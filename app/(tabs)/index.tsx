@@ -1,31 +1,126 @@
-import { StyleSheet } from 'react-native';
+import { useState } from 'react';
+import { View } from 'react-native';
+import { useTypedRouter } from '@/hooks/useTypedRouter';
 
-import EditScreenInfo from '@/components/EditScreenInfo';
-import { Text, View } from '@/components/Themed';
+import { Screen, SectionHeader, DashboardSkeleton } from '@/components/ui';
+import { AnimatedSection } from '@/components/animations/AnimatedSection';
+import { WelcomeHeader } from '@/features/home/WelcomeHeader';
+import { HealthSummaryCard } from '@/features/home/HealthSummaryCard';
+import { QuickActionGrid } from '@/features/home/QuickActionGrid';
+import { UpcomingCareSchedule } from '@/features/home/UpcomingCareSchedule';
+import { HealthActivityTimeline } from '@/features/home/HealthActivityTimeline';
+import { WearableStatusCard } from '@/features/home/WearableStatusCard';
+import { FamilyMonitoringWidget } from '@/features/home/FamilyMonitoringWidget';
+import { AIHealthAssistantCard } from '@/features/home/AIHealthAssistantCard';
+import { useUser } from '@/hooks/useUser';
+import { useDashboard } from '@/hooks/useDashboard';
+import { useInsurance } from '@/hooks/useInsurance';
+import { InsuranceDetailsModal } from '@/features/insurance';
+import { ROUTES } from '@/constants/routes';
+import { getUserAvatarSource } from '@/constants/profile';
+import { getDisplayName } from '@/utils/format';
 
-export default function TabOneScreen() {
+export default function HomeScreen() {
+  const router = useTypedRouter();
+  const [insuranceModalVisible, setInsuranceModalVisible] = useState(false);
+  const { data: user } = useUser();
+  const { data: dashboard, isLoading, refetch, isRefetching } = useDashboard();
+  const { data: insurance } = useInsurance();
+
+  if (isLoading || !dashboard) {
+    return (
+      <Screen>
+        <DashboardSkeleton />
+      </Screen>
+    );
+  }
+
+  const displayName = user
+    ? getDisplayName(user.firstName, user.lastName)
+    : 'Guest';
+
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Tab One</Text>
-      <View style={styles.separator} lightColor="#eee" darkColor="rgba(255,255,255,0.1)" />
-      <EditScreenInfo path="app/(tabs)/index.tsx" />
-    </View>
+    <Screen
+      onRefresh={() => refetch()}
+      refreshing={isRefetching}
+    >
+      {/* 1. Welcome Header */}
+      <AnimatedSection index={0}>
+        <WelcomeHeader
+          name={displayName}
+          avatarSource={user ? getUserAvatarSource(user.avatar) : undefined}
+          firstName={user?.firstName}
+          lastName={user?.lastName}
+          notificationCount={dashboard.notificationCount}
+          hasInsurance={!!insurance}
+          onInsurancePress={() => setInsuranceModalVisible(true)}
+          onProfilePress={() => router.push(ROUTES.PROFILE)}
+        />
+      </AnimatedSection>
+
+      <InsuranceDetailsModal
+        visible={insuranceModalVisible}
+        insurance={insurance ?? null}
+        onClose={() => setInsuranceModalVisible(false)}
+      />
+
+      {/* 2. Health Summary Card */}
+      <AnimatedSection index={1} className="mb-6 mt-5">
+        <HealthSummaryCard vitals={dashboard.vitals} />
+      </AnimatedSection>
+
+      {/* 3. Quick Action Grid */}
+      <AnimatedSection index={2} className="mb-8">
+        <SectionHeader
+          title="Quick Actions"
+          subtitle="Book care services instantly"
+        />
+        <QuickActionGrid actions={dashboard.quickActions} />
+      </AnimatedSection>
+
+      {/* 4. Upcoming Care Schedule */}
+      <AnimatedSection index={3} className="mb-8">
+        <UpcomingCareSchedule />
+      </AnimatedSection>
+
+      {/* 5. Recent Health Activity Timeline */}
+      <AnimatedSection index={4} className="mb-8">
+        <SectionHeader
+          title="Recent Activity"
+          subtitle="Your health timeline"
+        />
+        <HealthActivityTimeline activities={dashboard.healthActivities} />
+      </AnimatedSection>
+
+      {/* 6. Connected Wearable Status */}
+      <AnimatedSection index={5} className="mb-8">
+        <SectionHeader
+          title="Connected Devices"
+          subtitle="Wearables & health IoT"
+          actionLabel="Device Hub"
+          onAction={() => router.push(ROUTES.WEARABLES)}
+        />
+        <WearableStatusCard devices={dashboard.wearables} />
+      </AnimatedSection>
+
+      {/* 7. Family Monitoring Widget */}
+      <AnimatedSection index={6} className="mb-8">
+        <SectionHeader
+          title="Family Monitoring"
+          subtitle="Stay connected with loved ones"
+          actionLabel="See All"
+          onAction={() => router.push(ROUTES.FAMILY_MONITORING)}
+        />
+        <FamilyMonitoringWidget members={dashboard.familyMembers} />
+      </AnimatedSection>
+
+      {/* 8. AI Health Assistant Card */}
+      <AnimatedSection index={7} className="mb-6">
+        <AIHealthAssistantCard
+          insight={dashboard.aiInsight}
+          onChatPress={() => router.push(ROUTES.AI_ASSISTANT)}
+        />
+      </AnimatedSection>
+    </Screen>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  title: {
-    fontSize: 20,
-    fontWeight: 'bold',
-  },
-  separator: {
-    marginVertical: 30,
-    height: 1,
-    width: '80%',
-  },
-});

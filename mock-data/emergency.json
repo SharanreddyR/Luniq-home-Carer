@@ -1,0 +1,59 @@
+{
+  "healthCard": {
+    "bloodGroup": "B+",
+    "allergies": ["Penicillin", "Peanuts", "Latex"],
+    "conditions": ["Hypertension", "Type 2 Diabetes", "Mild Arthritis"],
+    "medications": ["Metformin 500mg", "Telma 40mg", "Ecosprin 75mg"],
+    "emergencyContacts": [
+      {
+        "id": "ec-001",
+        "name": "Rahul Sharma",
+        "relationship": "Son",
+        "phone": "+91 98765 43210",
+        "avatar": "https://i.pravatar.cc/150?u=rahul-sharma",
+        "isPrimary": true
+      },
+      {
+        "id": "ec-002",
+        "name": "Priya Sharma",
+        "relationship": "Daughter",
+        "phone": "+91 98765 12345",
+        "avatar": "https://i.pravatar.cc/150?u=priya-sharma-f",
+        "isPrimary": false
+      },
+      {
+        "id": "ec-003",
+        "name": "Dr. Arvind Mehta",
+        "relationship": "Primary Physician",
+        "phone": "+91 22 2640 1234",
+        "avatar": "https://i.pravatar.cc/150?u=arvind-mehta",
+        "isPrimary": false
+      }
+    ],
+    "insurance": {
+      "provider": "Star Health Insurance",
+      "policyNumber": "SH-2024-78432",
+      "groupNumber": "GRP-11905",
+      "validUntil": "2026-12-31"
+    },
+    "organDonor": true,
+    "mobilityNotes": "Uses walker for mobility. Requires assistance with stairs."
+  },
+  "ambulanceTracking": {
+    "id": "amb-track-001",
+    "status": "en_route",
+    "ambulanceName": "108 Emergency Ambulance Unit 7",
+    "driverName": "Vikram Singh",
+    "driverPhone": "+91 98765 00008",
+    "eta": "8 min",
+    "etaMinutes": 8,
+    "distance": "2.4 km",
+    "currentLocation": "SV Road & Andheri Station, Mumbai",
+    "destination": "Flat 402, Andheri West, Mumbai, Maharashtra 400058",
+    "vehicleNumber": "MH-02-AMB-1087",
+    "coordinates": {
+      "lat": 19.1197,
+      "lng": 72.8468
+    }
+  }
+}

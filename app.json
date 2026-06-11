@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "DemoApp",
-    "slug": "DemoApp",
+    "name": "Luniq HomeCare",
+    "slug": "luniq-homecare",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "demoapp",
+    "scheme": "luniq-homecare",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
@@ -31,7 +31,7 @@
         {
           "image": "./assets/images/splash-icon.png",
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#2F80ED"
         }
       ]
     ],

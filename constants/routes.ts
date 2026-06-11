@@ -1,0 +1,33 @@
+export const ROUTES = {
+  HOME: '/',
+  CARE: '/care',
+  APPOINTMENTS: '/appointments',
+  ANALYTICS: '/analytics',
+  PROFILE: '/profile',
+  APPOINTMENT_DETAIL: (id: string) => `/appointment/${id}` as const,
+  CAREGIVER_DETAIL: (id: string) => `/caregiver/${id}` as const,
+  SERVICES: '/services',
+  SERVICE_DETAIL: (id: string) => `/services/${id}` as const,
+  SERVICE_BOOK: (id: string) => `/services/${id}/book` as const,
+  EMERGENCY: '/emergency',
+  EMERGENCY_HEALTH_CARD: '/emergency/health-card',
+  EMERGENCY_TRACKING: '/emergency/tracking',
+  EMERGENCY_CONTACTS: '/emergency/contacts',
+  FAMILY_MONITORING: '/family-monitoring',
+  HEALTH_RECORDS: '/health-records',
+  HEALTH_RECORDS_FOLDER: (id: string) => `/health-records/folder/${id}` as const,
+  HEALTH_RECORDS_DOCUMENT: (id: string) => `/health-records/document/${id}` as const,
+  AI_ASSISTANT: '/ai-assistant',
+  WEARABLES: '/wearables',
+  WEARABLES_PAIRING: '/wearables/pairing',
+  WEARABLES_FALL_HISTORY: '/wearables/fall-history',
+  WEARABLES_ALERTS: '/wearables/alerts',
+} as const;
+
+export const TAB_CONFIG = [
+  { name: 'index', title: 'Home', icon: 'home' },
+  { name: 'care', title: 'Care', icon: 'heart' },
+  { name: 'appointments', title: 'Schedule', icon: 'calendar' },
+  { name: 'analytics', title: 'Insights', icon: 'chart' },
+  { name: 'profile', title: 'Profile', icon: 'person' },
+] as const;

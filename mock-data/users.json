@@ -1,0 +1,24 @@
+{
+  "id": "user-001",
+  "firstName": "Sharan",
+  "lastName": "R",
+  "email": "sharan.r@gmail.com",
+  "phone": "+91 98765 43210",
+  "avatar": "",
+  "dateOfBirth": "1995-08-22",
+  "address": "Flat 402, Shanti Apartments, Andheri West, Mumbai, Maharashtra 400058",
+  "emergencyContact": {
+    "name": "Rahul Sharma",
+    "relationship": "Brother",
+    "phone": "+91 98200 12345"
+  },
+  "healthProfile": {
+    "bloodType": "O+",
+    "allergies": ["Dust"],
+    "conditions": ["Mild Hypertension"],
+    "medications": ["Telma 40"],
+    "mobilityLevel": "independent"
+  },
+  "memberSince": "2023-06-12",
+  "hasInsurance": true
+}

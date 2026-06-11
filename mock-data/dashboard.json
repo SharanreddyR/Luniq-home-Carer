@@ -1,0 +1,253 @@
+{
+  "notificationCount": 3,
+  "vitals": [
+    {
+      "id": "v-001",
+      "label": "Heart Rate",
+      "value": "72",
+      "unit": "bpm",
+      "status": "normal",
+      "icon": "heart",
+      "trend": "stable"
+    },
+    {
+      "id": "v-002",
+      "label": "Blood Pressure",
+      "value": "128/82",
+      "unit": "mmHg",
+      "status": "normal",
+      "icon": "bp",
+      "trend": "down"
+    },
+    {
+      "id": "v-003",
+      "label": "Oxygen Level",
+      "value": "98",
+      "unit": "%",
+      "status": "normal",
+      "icon": "oxygen",
+      "trend": "stable"
+    },
+    {
+      "id": "v-004",
+      "label": "Temperature",
+      "value": "36.9",
+      "unit": "°C",
+      "status": "normal",
+      "icon": "temp",
+      "trend": "stable"
+    }
+  ],
+  "quickActions": [
+    {
+      "id": "qa-001",
+      "label": "Book Nurse",
+      "icon": "nurse",
+      "route": "/services/nurse-at-home",
+      "color": "#2F80ED",
+      "bgColor": "#EBF3FE"
+    },
+    {
+      "id": "qa-002",
+      "label": "Doctor Visit",
+      "icon": "doctor",
+      "route": "/services/doctor-home-visit",
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
+    },
+    {
+      "id": "qa-003",
+      "label": "Video Consult",
+      "icon": "video",
+      "route": "/services/video-consultation",
+      "color": "#8B5CF6",
+      "bgColor": "#F3E8FF"
+    },
+    {
+      "id": "qa-004",
+      "label": "Lab Test",
+      "icon": "lab",
+      "route": "/services/lab-test-at-home",
+      "color": "#06B6D4",
+      "bgColor": "#CFFAFE"
+    },
+    {
+      "id": "qa-005",
+      "label": "Rent Equipment",
+      "icon": "equipment",
+      "route": "/services/medical-equipment-rental",
+      "color": "#6366F1",
+      "bgColor": "#EEF2FF"
+    },
+    {
+      "id": "qa-006",
+      "label": "Buy Equipment",
+      "icon": "equipment-buy",
+      "route": "/services/medical-equipment-purchase",
+      "color": "#7C3AED",
+      "bgColor": "#F3E8FF"
+    },
+    {
+      "id": "qa-007",
+      "label": "Order Medicines",
+      "icon": "medicine",
+      "route": "/services/medicine-purchase",
+      "color": "#059669",
+      "bgColor": "#D1FAE5"
+    },
+    {
+      "id": "qa-008",
+      "label": "Physiotherapy",
+      "icon": "physio",
+      "route": "/services/physiotherapy",
+      "color": "#F59E0B",
+      "bgColor": "#FEF3C7"
+    },
+    {
+      "id": "qa-009",
+      "label": "Health Records",
+      "icon": "records",
+      "route": "/health-records",
+      "color": "#1A73E8",
+      "bgColor": "#E8F0FE"
+    },
+    {
+      "id": "qa-010",
+      "label": "Device Hub",
+      "icon": "wearables",
+      "route": "/wearables",
+      "color": "#0891B2",
+      "bgColor": "#E0F7FA"
+    },
+    {
+      "id": "qa-011",
+      "label": "Luniq AI",
+      "icon": "ai",
+      "route": "/ai-assistant",
+      "color": "#2F80ED",
+      "bgColor": "#EBF3FE"
+    },
+    {
+      "id": "qa-012",
+      "label": "Emergency SOS",
+      "icon": "sos",
+      "route": "/emergency",
+      "color": "#EB5757",
+      "bgColor": "#FDEEEE",
+      "isEmergency": true
+    }
+  ],
+  "healthActivities": [
+    {
+      "id": "act-001",
+      "title": "Morning Medication Taken",
+      "description": "Metformin 500mg and Telma 40mg administered by Priya Sharma, RN",
+      "timestamp": "2026-06-11T09:15:00",
+      "type": "medication",
+      "icon": "💊"
+    },
+    {
+      "id": "act-002",
+      "title": "Vitals Recorded",
+      "description": "Blood pressure 128/82 mmHg — within normal range",
+      "timestamp": "2026-06-11T09:20:00",
+      "type": "vitals",
+      "icon": "❤️"
+    },
+    {
+      "id": "act-003",
+      "title": "Physical Therapy Session",
+      "description": "45-min balance exercises with Rajesh Patel, DPT",
+      "timestamp": "2026-06-10T14:30:00",
+      "type": "exercise",
+      "icon": "🏃"
+    },
+    {
+      "id": "act-004",
+      "title": "Nutrition Plan Updated",
+      "description": "Low-sodium Indian meal plan prepared by care team",
+      "timestamp": "2026-06-10T11:00:00",
+      "type": "visit",
+      "icon": "🥗"
+    },
+    {
+      "id": "act-005",
+      "title": "Hydration Reminder",
+      "description": "Daily water intake goal reached — 8 glasses completed",
+      "timestamp": "2026-06-09T18:00:00",
+      "type": "alert",
+      "icon": "💧"
+    }
+  ],
+  "wearables": [
+    {
+      "id": "w-001",
+      "name": "Apple Watch Series 9",
+      "type": "Smartwatch",
+      "connected": true,
+      "battery": 78,
+      "lastSync": "2026-06-11T09:25:00",
+      "icon": "⌚"
+    },
+    {
+      "id": "w-002",
+      "name": "Omron BP Monitor",
+      "type": "Blood Pressure",
+      "connected": true,
+      "battery": 92,
+      "lastSync": "2026-06-11T09:20:00",
+      "icon": "🩺"
+    },
+    {
+      "id": "w-003",
+      "name": "Accu-Chek Glucometer",
+      "type": "Sugar Monitor",
+      "connected": false,
+      "battery": 0,
+      "lastSync": "2026-06-08T10:00:00",
+      "icon": "📟"
+    }
+  ],
+  "familyMembers": [
+    {
+      "id": "fm-001",
+      "name": "Rahul Sharma",
+      "relationship": "Son",
+      "avatar": "https://i.pravatar.cc/150?u=rahul-sharma",
+      "healthStatus": "stable",
+      "lastCheckIn": "2026-06-11T08:30:00",
+      "vitals": [
+        { "label": "Status", "value": "Monitoring Active" }
+      ]
+    },
+    {
+      "id": "fm-002",
+      "name": "Priya Sharma",
+      "relationship": "Daughter",
+      "avatar": "https://i.pravatar.cc/150?u=priya-sharma-f",
+      "healthStatus": "stable",
+      "lastCheckIn": "2026-06-10T19:45:00",
+      "vitals": [
+        { "label": "Status", "value": "All Clear" }
+      ]
+    },
+    {
+      "id": "fm-003",
+      "name": "Vikram Sharma",
+      "relationship": "Brother",
+      "avatar": "https://i.pravatar.cc/150?u=vikram-sharma",
+      "healthStatus": "attention",
+      "lastCheckIn": "2026-06-09T14:00:00",
+      "vitals": [
+        { "label": "BP", "value": "142/90" }
+      ]
+    }
+  ],
+  "aiInsight": {
+    "id": "ai-001",
+    "message": "Your vitals have been stable for 7 consecutive days. Great progress!",
+    "suggestion": "Consider scheduling a follow-up physiotherapy session to maintain mobility gains.",
+    "confidence": 94,
+    "category": "wellness"
+  }
+}

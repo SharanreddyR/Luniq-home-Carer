@@ -1,0 +1,38 @@
+import userData from './users.json';
+import caregiversData from './caregivers.json';
+import servicesData from './services.json';
+import appointmentsData from './appointments.json';
+import analyticsData from './analytics.json';
+import dashboardData from './dashboard.json';
+import providersData from './providers.json';
+import emergencyData from './emergency.json';
+import familyMonitoringData from './family-monitoring.json';
+import healthRecordsData from './health-records.json';
+import aiAssistantData from './ai-assistant.json';
+import wearablesData from './wearables.json';
+
+import type { User } from '@/types/user';
+import type { Caregiver, CareService } from '@/types/care';
+import type { Appointment } from '@/types/appointment';
+import type { AnalyticsData } from '@/types/analytics';
+import type { DashboardData } from '@/types/dashboard';
+import type { ServiceProvider } from '@/types/serviceBooking';
+import type { EmergencyHealthCard, AmbulanceTracking } from '@/types/emergency';
+import type { FamilyMonitoringData } from '@/types/familyMonitoring';
+import type { HealthRecordsVault } from '@/types/healthRecords';
+import type { AIAssistantConfig } from '@/types/aiAssistant';
+import type { WearableDashboardData } from '@/types/wearables';
+
+export const mockUser: User = userData as User;
+export const mockCaregivers: Caregiver[] = caregiversData as Caregiver[];
+export const mockServices: CareService[] = servicesData as CareService[];
+export const mockAppointments: Appointment[] = appointmentsData as Appointment[];
+export const mockAnalytics: AnalyticsData = analyticsData as AnalyticsData;
+export const mockDashboard: DashboardData = dashboardData as DashboardData;
+export const mockProviders: ServiceProvider[] = providersData as ServiceProvider[];
+export const mockEmergencyHealthCard: EmergencyHealthCard = emergencyData.healthCard as EmergencyHealthCard;
+export const mockAmbulanceTracking: AmbulanceTracking = emergencyData.ambulanceTracking as AmbulanceTracking;
+export const mockFamilyMonitoring: FamilyMonitoringData = familyMonitoringData as FamilyMonitoringData;
+export const mockHealthRecords: HealthRecordsVault = healthRecordsData as HealthRecordsVault;
+export const mockAIAssistant: AIAssistantConfig = aiAssistantData as AIAssistantConfig;
+export const mockWearables: WearableDashboardData = wearablesData as WearableDashboardData;

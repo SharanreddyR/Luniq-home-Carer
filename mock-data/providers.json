@@ -1,0 +1,668 @@
+[
+  {
+    "id": "prov-001",
+    "serviceId": "nurse-at-home",
+    "name": "Priya Deshmukh",
+    "title": "Registered Nurse",
+    "avatar": "https://i.pravatar.cc/150?u=priya-d",
+    "rating": 4.9,
+    "reviewCount": 127,
+    "distance": "1.2 km",
+    "availability": "available",
+    "nextSlot": "Now",
+    "hourlyRate": 599,
+    "instantRate": 599,
+    "bookingModes": [
+      "instant"
+    ],
+    "experience": 12,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Wound Care",
+      "IV Therapy",
+      "Medication Management"
+    ]
+  },
+  {
+    "id": "prov-002",
+    "serviceId": "nurse-at-home",
+    "name": "Anjali Nair",
+    "title": "Certified Nursing Assistant",
+    "avatar": "https://i.pravatar.cc/150?u=anjali-n",
+    "rating": 4.7,
+    "reviewCount": 89,
+    "distance": "2.4 km",
+    "availability": "busy",
+    "nextSlot": "2:00 PM",
+    "hourlyRate": 399,
+    "scheduledRate": 399,
+    "bookingModes": [
+      "scheduled"
+    ],
+    "experience": 6,
+    "languages": [
+      "English",
+      "Malayalam"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Personal Care",
+      "Vitals Monitoring"
+    ]
+  },
+  {
+    "id": "prov-003",
+    "serviceId": "nurse-at-home",
+    "name": "Kavita Joshi",
+    "title": "Registered Nurse",
+    "avatar": "https://i.pravatar.cc/150?u=kavita-j",
+    "rating": 4.8,
+    "reviewCount": 64,
+    "distance": "3.1 km",
+    "availability": "available",
+    "nextSlot": "11:30 AM",
+    "hourlyRate": 549,
+    "scheduledRate": 549,
+    "bookingModes": [
+      "scheduled"
+    ],
+    "experience": 8,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Post-Surgical Care",
+      "Diabetes Management"
+    ]
+  },
+  {
+    "id": "prov-n004",
+    "serviceId": "nurse-at-home",
+    "name": "Meera Kulkarni",
+    "title": "Senior Registered Nurse",
+    "avatar": "https://i.pravatar.cc/150?u=meera-k",
+    "rating": 4.9,
+    "reviewCount": 98,
+    "distance": "0.9 km",
+    "availability": "available",
+    "nextSlot": "Now",
+    "hourlyRate": 649,
+    "instantRate": 649,
+    "bookingModes": [
+      "instant"
+    ],
+    "experience": 15,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Emergency Care",
+      "Post-Op Nursing"
+    ]
+  },
+  {
+    "id": "prov-n005",
+    "serviceId": "nurse-at-home",
+    "name": "Sneha Verma",
+    "title": "Registered Nurse",
+    "avatar": "https://i.pravatar.cc/150?u=sneha-v",
+    "rating": 4.8,
+    "reviewCount": 76,
+    "distance": "1.8 km",
+    "availability": "available",
+    "nextSlot": "Now",
+    "hourlyRate": 549,
+    "instantRate": 549,
+    "bookingModes": [
+      "instant"
+    ],
+    "experience": 9,
+    "languages": [
+      "English"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Elderly Care",
+      "IV Therapy"
+    ]
+  },
+  {
+    "id": "prov-004",
+    "serviceId": "doctor-home-visit",
+    "name": "Dr. Arvind Mehta",
+    "title": "General Physician",
+    "avatar": "https://i.pravatar.cc/150?u=arvind-mehta",
+    "rating": 4.9,
+    "reviewCount": 203,
+    "distance": "0.8 km",
+    "availability": "available",
+    "nextSlot": "Now",
+    "hourlyRate": 1099,
+    "instantRate": 1099,
+    "scheduledRate": 899,
+    "bookingModes": [
+      "instant",
+      "scheduled"
+    ],
+    "experience": 18,
+    "languages": [
+      "English",
+      "Gujarati"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Geriatric Medicine",
+      "Chronic Disease"
+    ]
+  },
+  {
+    "id": "prov-005",
+    "serviceId": "doctor-home-visit",
+    "name": "Dr. Anita Rao",
+    "title": "Internal Medicine",
+    "avatar": "https://i.pravatar.cc/150?u=anita-r",
+    "rating": 4.8,
+    "reviewCount": 156,
+    "distance": "2.0 km",
+    "availability": "available",
+    "nextSlot": "11:00 AM",
+    "hourlyRate": 999,
+    "scheduledRate": 999,
+    "bookingModes": [
+      "scheduled"
+    ],
+    "experience": 15,
+    "languages": [
+      "English",
+      "Telugu"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Diabetes",
+      "Hypertension",
+      "Heart Disease"
+    ]
+  },
+  {
+    "id": "prov-006",
+    "serviceId": "doctor-home-visit",
+    "name": "Dr. Sanjay Gupta",
+    "title": "Family Medicine",
+    "avatar": "https://i.pravatar.cc/150?u=sanjay-g",
+    "rating": 4.7,
+    "reviewCount": 98,
+    "distance": "3.5 km",
+    "availability": "busy",
+    "nextSlot": "Now",
+    "hourlyRate": 899,
+    "instantRate": 899,
+    "bookingModes": [
+      "instant"
+    ],
+    "experience": 10,
+    "languages": [
+      "English"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Preventive Care",
+      "Elderly Health"
+    ]
+  },
+  {
+    "id": "prov-007",
+    "serviceId": "video-consultation",
+    "name": "Dr. Neha Kapoor",
+    "title": "Telemedicine Specialist · MBBS",
+    "avatar": "https://i.pravatar.cc/150?u=neha-k",
+    "rating": 4.9,
+    "reviewCount": 312,
+    "distance": "Online",
+    "availability": "available",
+    "nextSlot": "10:30 AM",
+    "hourlyRate": 599,
+    "experience": 9,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "General Consultation",
+      "Follow-ups"
+    ]
+  },
+  {
+    "id": "prov-008",
+    "serviceId": "video-consultation",
+    "name": "Dr. Raj Malhotra",
+    "title": "Psychiatrist · MBBS, MD",
+    "avatar": "https://i.pravatar.cc/150?u=raj-m",
+    "rating": 4.8,
+    "reviewCount": 178,
+    "distance": "Online",
+    "availability": "available",
+    "nextSlot": "3:00 PM",
+    "hourlyRate": 799,
+    "experience": 14,
+    "languages": [
+      "English",
+      "Punjabi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Mental Health",
+      "Anxiety & Depression"
+    ]
+  },
+  {
+    "id": "prov-v009",
+    "serviceId": "video-consultation",
+    "name": "Dr. Anita Rao",
+    "title": "Internal Medicine · MBBS, MD",
+    "avatar": "https://i.pravatar.cc/150?u=anita-r",
+    "rating": 4.8,
+    "reviewCount": 156,
+    "distance": "Online",
+    "availability": "available",
+    "nextSlot": "11:00 AM",
+    "hourlyRate": 699,
+    "experience": 15,
+    "languages": [
+      "English",
+      "Telugu"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Diabetes",
+      "Hypertension",
+      "Heart Disease"
+    ]
+  },
+  {
+    "id": "prov-v010",
+    "serviceId": "video-consultation",
+    "name": "Dr. Arvind Mehta",
+    "title": "General Physician · MBBS",
+    "avatar": "https://i.pravatar.cc/150?u=arvind-mehta",
+    "rating": 4.9,
+    "reviewCount": 203,
+    "distance": "Online",
+    "availability": "available",
+    "nextSlot": "2:00 PM",
+    "hourlyRate": 899,
+    "experience": 18,
+    "languages": [
+      "English",
+      "Gujarati"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Geriatric Medicine",
+      "Chronic Disease"
+    ]
+  },
+  {
+    "id": "prov-v011",
+    "serviceId": "video-consultation",
+    "name": "Dr. Priya Menon",
+    "title": "Dermatologist · MBBS, MD",
+    "avatar": "https://i.pravatar.cc/150?u=priya-menon",
+    "rating": 4.7,
+    "reviewCount": 94,
+    "distance": "Online",
+    "availability": "busy",
+    "nextSlot": "5:00 PM",
+    "hourlyRate": 649,
+    "experience": 10,
+    "languages": [
+      "English",
+      "Malayalam"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Skin Care",
+      "Allergy & Rashes"
+    ]
+  },
+  {
+    "id": "prov-009",
+    "serviceId": "physiotherapy",
+    "name": "Rajesh Patel",
+    "title": "Physical Therapist",
+    "avatar": "https://i.pravatar.cc/150?u=rajesh-p",
+    "rating": 4.8,
+    "reviewCount": 89,
+    "distance": "1.5 km",
+    "availability": "available",
+    "nextSlot": "Now",
+    "hourlyRate": 799,
+    "instantRate": 799,
+    "scheduledRate": 699,
+    "bookingModes": [
+      "instant",
+      "scheduled"
+    ],
+    "experience": 8,
+    "languages": [
+      "English",
+      "Gujarati"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Mobility Training",
+      "Fall Prevention"
+    ]
+  },
+  {
+    "id": "prov-010",
+    "serviceId": "physiotherapy",
+    "name": "Meera Singh",
+    "title": "Geriatric PT Specialist",
+    "avatar": "https://i.pravatar.cc/150?u=meera-s",
+    "rating": 4.9,
+    "reviewCount": 67,
+    "distance": "2.8 km",
+    "availability": "available",
+    "nextSlot": "1:00 PM",
+    "hourlyRate": 749,
+    "scheduledRate": 749,
+    "bookingModes": [
+      "scheduled"
+    ],
+    "experience": 11,
+    "languages": [
+      "English",
+      "Punjabi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Post-Op Rehab",
+      "Balance Training"
+    ]
+  },
+  {
+    "id": "prov-011",
+    "serviceId": "caretaker-booking",
+    "name": "Sunita Reddy",
+    "title": "Certified Caregiver",
+    "avatar": "https://i.pravatar.cc/150?u=sunita-r",
+    "rating": 4.9,
+    "reviewCount": 145,
+    "distance": "1.0 km",
+    "availability": "available",
+    "nextSlot": "8:00 AM",
+    "hourlyRate": 399,
+    "experience": 7,
+    "languages": [
+      "English",
+      "Telugu"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Dementia Care",
+      "Meal Preparation"
+    ]
+  },
+  {
+    "id": "prov-012",
+    "serviceId": "caretaker-booking",
+    "name": "Ramesh Kumar",
+    "title": "Senior Caregiver",
+    "avatar": "https://i.pravatar.cc/150?u=ramesh-k",
+    "rating": 4.6,
+    "reviewCount": 72,
+    "distance": "2.2 km",
+    "availability": "busy",
+    "nextSlot": "6:00 PM",
+    "hourlyRate": 349,
+    "experience": 5,
+    "languages": [
+      "English"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Companionship",
+      "Personal Care"
+    ]
+  },
+  {
+    "id": "prov-013",
+    "serviceId": "lab-test-at-home",
+    "name": "HealthLab Pro",
+    "title": "NABL Accredited Lab",
+    "avatar": "https://i.pravatar.cc/150?u=healthlab",
+    "rating": 4.8,
+    "reviewCount": 534,
+    "distance": "1.8 km",
+    "availability": "available",
+    "nextSlot": "7:00 AM",
+    "hourlyRate": 499,
+    "experience": 10,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Blood Tests",
+      "Full Body Checkup"
+    ]
+  },
+  {
+    "id": "prov-014",
+    "serviceId": "lab-test-at-home",
+    "name": "Thyrocare Labs",
+    "title": "Home Collection Service",
+    "avatar": "https://i.pravatar.cc/150?u=thyrocare",
+    "rating": 4.7,
+    "reviewCount": 289,
+    "distance": "3.0 km",
+    "availability": "available",
+    "nextSlot": "8:30 AM",
+    "hourlyRate": 449,
+    "experience": 8,
+    "languages": [
+      "English"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Urine Tests",
+      "Specialized Panels"
+    ]
+  },
+  {
+    "id": "prov-015",
+    "serviceId": "medical-equipment-rental",
+    "name": "MedEquip India",
+    "title": "Equipment Provider",
+    "avatar": "https://i.pravatar.cc/150?u=medequip",
+    "rating": 4.8,
+    "reviewCount": 198,
+    "distance": "2.5 km",
+    "availability": "available",
+    "nextSlot": "Same Day",
+    "hourlyRate": 500,
+    "experience": 12,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Oxygen Concentrators",
+      "Hospital Beds",
+      "BP Monitors"
+    ]
+  },
+  {
+    "id": "prov-016",
+    "serviceId": "medical-equipment-rental",
+    "name": "OxygenCare Mumbai",
+    "title": "Medical Equipment",
+    "avatar": "https://i.pravatar.cc/150?u=oxygencare",
+    "rating": 4.6,
+    "reviewCount": 112,
+    "distance": "4.0 km",
+    "availability": "available",
+    "nextSlot": "Next Day",
+    "hourlyRate": 450,
+    "experience": 6,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Wheelchairs",
+      "Patient Monitors"
+    ]
+  },
+  {
+    "id": "prov-017",
+    "serviceId": "ambulance-booking",
+    "name": "108 Emergency Ambulance",
+    "title": "Emergency Transport",
+    "avatar": "https://i.pravatar.cc/150?u=amb108",
+    "rating": 4.9,
+    "reviewCount": 421,
+    "distance": "0.5 km",
+    "availability": "available",
+    "nextSlot": "15 min",
+    "hourlyRate": 1500,
+    "experience": 15,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Emergency",
+      "ICU Transport"
+    ]
+  },
+  {
+    "id": "prov-018",
+    "serviceId": "ambulance-booking",
+    "name": "StanPlus Ambulance",
+    "title": "Medical Ambulance",
+    "avatar": "https://i.pravatar.cc/150?u=stanplus",
+    "rating": 4.7,
+    "reviewCount": 267,
+    "distance": "1.2 km",
+    "availability": "available",
+    "nextSlot": "20 min",
+    "hourlyRate": 1200,
+    "experience": 10,
+    "languages": [
+      "English"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Non-Emergency",
+      "Hospital Transfer"
+    ]
+  },
+  {
+    "id": "prov-019",
+    "serviceId": "medical-equipment-purchase",
+    "name": "Medkart Pharmacy",
+    "title": "Medical Equipment Store",
+    "avatar": "https://i.pravatar.cc/150?u=medkart",
+    "rating": 4.8,
+    "reviewCount": 312,
+    "distance": "1.8 km",
+    "availability": "available",
+    "nextSlot": "Same Day",
+    "hourlyRate": 0,
+    "experience": 10,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "BP Monitors",
+      "Glucometers",
+      "Nebulizers"
+    ]
+  },
+  {
+    "id": "prov-020",
+    "serviceId": "medical-equipment-purchase",
+    "name": "Apollo Home Healthcare",
+    "title": "Equipment Sales",
+    "avatar": "https://i.pravatar.cc/150?u=apollo-home",
+    "rating": 4.9,
+    "reviewCount": 445,
+    "distance": "3.2 km",
+    "availability": "available",
+    "nextSlot": "Next Day",
+    "hourlyRate": 0,
+    "experience": 15,
+    "languages": [
+      "English"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Oxygen Concentrators",
+      "Hospital Beds",
+      "Wheelchairs"
+    ]
+  },
+  {
+    "id": "prov-021",
+    "serviceId": "medicine-purchase",
+    "name": "Netmeds Pharmacy",
+    "title": "Online Pharmacy",
+    "avatar": "https://i.pravatar.cc/150?u=netmeds",
+    "rating": 4.7,
+    "reviewCount": 892,
+    "distance": "2.0 km",
+    "availability": "available",
+    "nextSlot": "30 min",
+    "hourlyRate": 0,
+    "experience": 8,
+    "languages": [
+      "English"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Prescription Medicines",
+      "OTC",
+      "Diabetes Care"
+    ]
+  },
+  {
+    "id": "prov-022",
+    "serviceId": "medicine-purchase",
+    "name": "PharmEasy",
+    "title": "Medicine Delivery",
+    "avatar": "https://i.pravatar.cc/150?u=pharmeasy",
+    "rating": 4.8,
+    "reviewCount": 1240,
+    "distance": "1.5 km",
+    "availability": "available",
+    "nextSlot": "45 min",
+    "hourlyRate": 0,
+    "experience": 6,
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "Generic Medicines",
+      "Supplements",
+      "Ayurveda"
+    ]
+  }
+]

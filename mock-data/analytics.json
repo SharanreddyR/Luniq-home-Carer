@@ -1,0 +1,67 @@
+{
+  "healthMetrics": [
+    {
+      "id": "hm-001",
+      "label": "Blood Pressure",
+      "value": 128,
+      "unit": "mmHg",
+      "trend": "stable",
+      "changePercent": 0,
+      "icon": "heart"
+    },
+    {
+      "id": "hm-002",
+      "label": "Heart Rate",
+      "value": 72,
+      "unit": "bpm",
+      "trend": "down",
+      "changePercent": -3,
+      "icon": "pulse"
+    },
+    {
+      "id": "hm-003",
+      "label": "Blood Glucose",
+      "value": 118,
+      "unit": "mg/dL",
+      "trend": "down",
+      "changePercent": -5,
+      "icon": "droplet"
+    },
+    {
+      "id": "hm-004",
+      "label": "Mobility Score",
+      "value": 78,
+      "unit": "%",
+      "trend": "up",
+      "changePercent": 8,
+      "icon": "walk"
+    }
+  ],
+  "weeklyActivity": [
+    { "x": "Mon", "y": 3.5 },
+    { "x": "Tue", "y": 2.0 },
+    { "x": "Wed", "y": 4.0 },
+    { "x": "Thu", "y": 2.5 },
+    { "x": "Fri", "y": 3.0 },
+    { "x": "Sat", "y": 1.5 },
+    { "x": "Sun", "y": 0 }
+  ],
+  "monthlyCareHours": [
+    { "x": "Jan", "y": 42 },
+    { "x": "Feb", "y": 38 },
+    { "x": "Mar", "y": 45 },
+    { "x": "Apr", "y": 52 },
+    { "x": "May", "y": 48 },
+    { "x": "Jun", "y": 36 }
+  ],
+  "serviceDistribution": [
+    { "x": "Medical", "y": 35 },
+    { "x": "Personal Care", "y": 25 },
+    { "x": "Therapy", "y": 20 },
+    { "x": "Companionship", "y": 12 },
+    { "x": "Other", "y": 8 }
+  ],
+  "satisfactionScore": 4.8,
+  "totalCareHours": 36,
+  "completedAppointments": 24
+}

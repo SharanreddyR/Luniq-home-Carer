@@ -1,0 +1,27 @@
+{
+  "id": "ins-001",
+  "userId": "user-001",
+  "status": "active",
+  "provider": "Star Health Insurance",
+  "planName": "Senior Care Optima",
+  "policyType": "Family Floater",
+  "policyNumber": "SH-2024-78432",
+  "groupNumber": "GRP-11905",
+  "memberId": "SHM-88421",
+  "policyHolder": "Sharan R",
+  "sumInsured": 500000,
+  "validFrom": "2024-01-01",
+  "validUntil": "2026-12-31",
+  "coveredMembers": [
+    "Sharan R",
+    "Rahul Sharma",
+    "Priya Sharma"
+  ],
+  "tpaName": "Medi Assist India",
+  "helpline": "1800-425-2255",
+  "coPay": "10%",
+  "networkHospitals": "14,000+",
+  "purchasedVia": "Luniq HomeCare",
+  "email": "support@starhealth.in",
+  "website": "www.starhealth.in"
+}

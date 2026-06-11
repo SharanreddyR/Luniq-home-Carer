@@ -1,0 +1,128 @@
+[
+  {
+    "id": "kb-greeting",
+    "category": "greeting",
+    "keywords": ["hi", "hello", "hey", "namaste", "good morning", "good evening"],
+    "priority": 10,
+    "response": "greeting"
+  },
+  {
+    "id": "kb-precaution-diabetes",
+    "category": "precaution",
+    "keywords": ["diabetes", "blood sugar", "glucose", "sugar level", "diabetic", "hba1c", "metformin"],
+    "priority": 8,
+    "response": "**Diabetes health precautions for you, {userName}:**\n\n**Daily monitoring:**\n• Check fasting glucose or use CGM as advised\n• Watch for signs of low sugar: sweating, shakiness, confusion\n• Keep fast-acting sugar (glucose tablets/juice) handy\n\n**Diet precautions:**\n• Prefer whole grains, dal, vegetables over refined carbs\n• Avoid sugary drinks and large fruit juice portions\n• Eat at regular intervals — don't skip meals\n\n**Foot & wound care:**\n• Inspect feet daily for cuts or blisters\n• Never walk barefoot; wear comfortable footwear\n• Report any wound that doesn't heal within 2 days\n\n**When to call your doctor:**\n• Fasting glucose consistently above 180 mg/dL\n• Repeated lows below 70 mg/dL\n• Nausea, vomiting, or fruity breath odour\n\nYour profile shows **Telma 40** and mild hypertension — keeping BP controlled also protects kidney health in diabetes."
+  },
+  {
+    "id": "kb-precaution-hypertension",
+    "category": "precaution",
+    "keywords": ["blood pressure", "hypertension", "bp high", "high bp", "telma", "pressure"],
+    "priority": 8,
+    "response": "**Blood pressure precautions for {userName}:**\n\n**Daily habits:**\n• Take **Telma 40** at the same time daily — do not skip doses\n• Limit salt (aim under 5g/day); avoid papad, pickles, packaged snacks\n• Walk 20–30 minutes most days; even post-meal walks help\n\n**Monitoring:**\n• Check BP at the same time each day, seated and rested\n• Your recent reading **128/82 mmHg** is in a good range — keep tracking weekly\n• Log readings to share with your doctor\n\n**Warning signs — seek care if:**\n• BP above **180/120** with headache or chest pain\n• Sudden vision changes, severe headache, or breathlessness\n• Dizziness with standing that doesn't improve\n\n**Lifestyle:**\n• Reduce stress — deep breathing 5 min twice daily\n• Limit alcohol; avoid tobacco completely\n• Sleep 7–8 hours — poor sleep raises BP"
+  },
+  {
+    "id": "kb-precaution-heart",
+    "category": "precaution",
+    "keywords": ["heart", "cardiac", "cholesterol", "chest", "cardio", "heart attack", "stroke"],
+    "priority": 8,
+    "response": "**Heart health precautions:**\n\n**Protect your heart daily:**\n• 150 min/week moderate activity (brisk walking counts)\n• Eat more fibre — oats, millets, vegetables, fatty fish if non-veg\n• Manage stress; avoid sudden heavy exertion if untrained\n\n**Know the warning signs:**\n• Chest pain/pressure spreading to arm, jaw, or back\n• Sudden breathlessness, cold sweat, nausea\n• Face drooping, arm weakness, speech difficulty (stroke)\n\n**→ Call 112 immediately for the above.**\n\n**Your vitals today:** Heart rate **72 bpm** — healthy resting range. Keep monitoring via your connected watch.\n\n**Medication:** If on statins or BP medicines, take consistently and report muscle pain or persistent cough to your doctor."
+  },
+  {
+    "id": "kb-precaution-monsoon",
+    "category": "precaution",
+    "keywords": ["monsoon", "rain", "dengue", "malaria", "mosquito", "waterborne", "typhoid", "leptospirosis"],
+    "priority": 7,
+    "response": "**Monsoon health precautions (India):**\n\n**Prevent waterborne illness:**\n• Drink boiled/filtered water only\n• Avoid street food with raw ingredients\n• Wash fruits and vegetables thoroughly\n\n**Mosquito-borne disease prevention:**\n• Use repellent; eliminate stagnant water near home\n• Wear full sleeves in evening hours\n• Use bed nets if mosquitoes are present\n\n**Watch for:**\n• High fever with body aches → could be dengue/malaria — get tested early\n• Jaundice, severe diarrhoea, or dehydration → see doctor promptly\n\n**For Mumbai weather:** Keep feet dry, change wet socks, and dry clothes quickly to prevent fungal infections."
+  },
+  {
+    "id": "kb-precaution-diet",
+    "category": "precaution",
+    "keywords": ["diet", "food", "eat", "nutrition", "meal", "eating", "calorie", "weight"],
+    "priority": 7,
+    "response": "**Healthy diet precautions for {userName}:**\n\n**Plate method (Indian meals):**\n• ½ plate vegetables/salad\n• ¼ plate protein — dal, paneer, egg, fish, or chicken\n• ¼ plate whole grains — brown rice, roti, millets\n\n**Precautions:**\n• You have **dust allergy** — wash produce well; warm foods may suit you better in allergy season\n• Limit fried foods and refined sugar\n• Include curd/probiotics for gut health\n• Stay hydrated — 2–2.5L water daily (more in heat)\n\n**Foods to moderate with hypertension:**\n• Pickles, papad, bakery items, instant noodles (high sodium)\n\n**Never replace prescribed medicines with diet changes alone** — use diet as support alongside medical care."
+  },
+  {
+    "id": "kb-precaution-exercise",
+    "category": "precaution",
+    "keywords": ["exercise", "workout", "walk", "yoga", "fitness", "physical activity", "gym"],
+    "priority": 7,
+    "response": "**Exercise precautions for safe activity:**\n\n**Before you start:**\n• Warm up 5 minutes; cool down after\n• If BP or heart conditions — avoid heavy lifting without doctor clearance\n• Stop if you feel chest pain, severe breathlessness, or dizziness\n\n**Recommended for you:**\n• **Brisk walking** 20–30 min daily (your step count is tracked on Apple Watch)\n• Light yoga or stretching for flexibility\n• Seated exercises if joints are sore\n\n**Hydration:** Drink water before and after exercise; avoid exercising in extreme heat without shade.\n\n**Recovery:** Rest days matter — overtraining raises injury risk. Aim for consistency over intensity."
+  },
+  {
+    "id": "kb-precaution-sleep",
+    "category": "precaution",
+    "keywords": ["sleep", "insomnia", "rest", "tired", "fatigue", "can't sleep"],
+    "priority": 7,
+    "response": "**Sleep & rest precautions:**\n\n**Sleep hygiene:**\n• Fixed bedtime and wake time (even weekends)\n• No screens 45–60 min before bed\n• Keep room cool, dark, and quiet\n• Avoid heavy meals and caffeine after 2 PM\n\n**When fatigue persists:**\n• Check if **Telma 40** timing affects evening energy — discuss with doctor\n• Rule out low haemoglobin, thyroid issues, or poor sleep apnea if snoring heavily\n• Short 20-min afternoon nap is OK; long naps disrupt night sleep\n\n**Seek medical review if:**\n• Sleeping less than 5 hours regularly with daytime drowsiness\n• Gasping or choking during sleep\n• Fatigue with unexplained weight change"
+  },
+  {
+    "id": "kb-precaution-mental",
+    "category": "precaution",
+    "keywords": ["stress", "anxiety", "depression", "mental", "worried", "panic", "mood"],
+    "priority": 7,
+    "response": "**Mental wellness precautions:**\n\n**Daily support steps:**\n• 5-minute breathing: inhale 4 sec, hold 4, exhale 6\n• Talk to someone you trust — isolation worsens stress\n• Limit news/social media if it increases anxiety\n• Maintain routine — sleep, meals, light exercise\n\n**When to seek professional help:**\n• Persistent sadness or anxiety for 2+ weeks\n• Sleep/appetite changes affecting daily life\n• Thoughts of self-harm — **call KIRAN 1800-599-0019** (24x7 India mental health helpline)\n\n**Emergency:** If you are in crisis, call **112** or go to nearest hospital.\n\nI'm here to support health guidance, but a counsellor or psychiatrist provides specialised mental health care."
+  },
+  {
+    "id": "kb-precaution-elderly",
+    "category": "precaution",
+    "keywords": ["elderly", "senior", "old age", "parents", "grandparent", "fall", "mobility"],
+    "priority": 6,
+    "response": "**Elderly care precautions:**\n\n**Fall prevention:**\n• Remove loose rugs and improve home lighting\n• Install grab bars in bathroom\n• Non-slip footwear; avoid wet floors\n• Use Luniq fall detector or smartwatch fall alerts\n\n**Medication safety:**\n• Pill organisers for multiple medicines\n• Never mix prescriptions without doctor advice\n• Regular medication reviews every 6 months\n\n**Health monitoring:**\n• BP, sugar, and weight checks as advised\n• Annual eye and hearing checks\n• Stay socially connected — isolation affects health\n\nBook a **nurse home visit** via Luniq for elderly vitals monitoring."
+  },
+  {
+    "id": "kb-precaution-covid-flu",
+    "category": "precaution",
+    "keywords": ["covid", "flu", "cold", "viral", "infection", "sore throat", "sneezing"],
+    "priority": 7,
+    "response": "**Cold, flu & infection precautions:**\n\n**Self-care:**\n• Rest, warm fluids, steam inhalation for congestion\n• Paracetamol for fever/body ache (if not allergic; follow dose on pack)\n• Isolate if feverish to protect family members\n\n**Precautions to stop spread:**\n• Cover cough/sneeze; wash hands frequently\n• Wear mask in crowded places when unwell\n• Avoid sharing utensils\n\n**See a doctor if:**\n• Fever above 101°F for more than 3 days\n• Breathlessness or SpO2 below 94%\n• Persistent chest pain or confusion\n• Symptoms worsen after initial improvement\n\nYour oxygen level **98%** is healthy — monitor with pulse oximeter if you develop breathing issues."
+  },
+  {
+    "id": "kb-symptom-fever",
+    "category": "symptom",
+    "keywords": ["fever", "temperature", "100", "101", "102", "38", "39", "hot", "chills"],
+    "priority": 9,
+    "response": "**Fever guidance for {userName}:**\n\nA fever is often your body's response to infection.\n\n**Home care:**\n• Rest and drink water, ORS, coconut water, or soup\n• Light clothing; avoid heavy blankets\n• Paracetamol 500–650mg if uncomfortable (max 4g/day for adults — confirm with your doctor)\n• Track temperature every 4 hours\n\n**Call doctor or book nurse visit if:**\n• Fever lasts more than 3 days\n• Above 103°F (39.4°C) that doesn't respond to medicine\n• Severe headache, stiff neck, or rash appears\n• You have diabetes or heart disease and feel very unwell\n\n⚠️ **Emergency (112):** breathlessness, chest pain, confusion, or fainting with fever."
+  },
+  {
+    "id": "kb-symptom-headache",
+    "category": "symptom",
+    "keywords": ["headache", "head ache", "migraine", "head pain"],
+    "priority": 9,
+    "response": "**Headache assessment:**\n\n**Common causes:** Tension, dehydration, eye strain, poor sleep, skipped meals, sinus congestion.\n\n**Try now:**\n• Drink 2 glasses of water\n• Rest in a quiet, dim room for 20 minutes\n• Gentle neck/shoulder stretch if from desk work\n• Limit screen time temporarily\n\n**Avoid:** Taking painkillers daily without medical advice — rebound headaches can develop.\n\n**Urgent care if:**\n• \"Worst headache of your life\" or sudden thunderclap onset\n• With fever, stiff neck, vision loss, confusion, or weakness\n• After a head injury\n\nHow long has this headache lasted, and where is the pain located?"
+  },
+  {
+    "id": "kb-medicine-telma",
+    "category": "medicine",
+    "keywords": ["telma", "telmisartan", "bp medicine", "blood pressure tablet"],
+    "priority": 9,
+    "response": "**About Telma 40 (Telmisartan):**\n\n**Purpose:** Controls blood pressure by relaxing blood vessels.\n\n**How to take:**\n• Usually once daily at the same time\n• Can take with or without food\n• Swallow whole with water\n\n**Precautions:**\n• Don't stop suddenly without doctor advice — BP may spike\n• Avoid excess potassium supplements unless prescribed\n• Limit alcohol — increases dizziness risk\n• Rise slowly from sitting to prevent lightheadedness\n\n**Report to doctor:**\n• Persistent dry cough (less common than older BP drugs)\n• Swelling of face/lips, severe dizziness, or muscle weakness\n\nYour current BP **128/82** suggests good control — keep taking as prescribed."
+  },
+  {
+    "id": "kb-medicine-general",
+    "category": "medicine",
+    "keywords": ["medicine", "medication", "pill", "tablet", "dose", "prescription", "side effect"],
+    "priority": 5,
+    "response": "**Medication safety precautions:**\n\n• Take medicines at the **same time daily** — set phone reminders\n• Never double a dose if you miss one; ask your doctor or pharmacist\n• Tell your doctor about all supplements and Ayurvedic medicines you take\n• Don't crush or split tablets unless advised\n• Store medicines cool and dry; check expiry dates\n\n**Your current profile medications:** Telma 40\n**Allergies noted:** Dust — tell doctors before any new prescription.\n\nShare the exact medicine name and I'll give specific guidance."
+  },
+  {
+    "id": "kb-report-general",
+    "category": "report",
+    "keywords": ["report", "lab", "test result", "blood test", "cbc", "lipid", "thyroid"],
+    "priority": 6,
+    "response": "I can help explain lab reports, {userName}.\n\n**To give accurate interpretation, share:**\n• Test name (e.g. CBC, Lipid Profile, HbA1c, Thyroid)\n• Your values and reference ranges if shown\n• Date of the test\n\n**Or** use the **attach button** to upload a report photo/PDF.\n\n**General precaution:** One abnormal value doesn't always mean disease — trends over time matter. Always discuss final interpretation with your treating doctor."
+  },
+  {
+    "id": "kb-emergency",
+    "category": "emergency",
+    "keywords": ["emergency", "112", "ambulance", "heart attack", "can't breathe", "unconscious", "severe"],
+    "priority": 15,
+    "response": "⚠️ **MEDICAL EMERGENCY GUIDANCE**\n\n**Call 112 immediately** if:\n• Chest pain or pressure lasting more than 5 minutes\n• Sudden severe breathlessness\n• Signs of stroke — face droop, arm weakness, speech trouble\n• Heavy bleeding, seizures, or loss of consciousness\n• Severe allergic reaction (swelling, can't breathe)\n\n**While waiting for help:**\n• Stay on the line with emergency operator\n• Unlock door if alone; keep phone nearby\n• Chew aspirin 325mg only if **not allergic** and suspected heart attack (if conscious and advised previously)\n\nUse **Luniq Emergency** in the app to alert contacts and share your health card.\n\nAre you safe right now?"
+  },
+  {
+    "id": "kb-precaution-general",
+    "category": "precaution",
+    "keywords": ["precaution", "prevent", "prevention", "safety", "health tips", "stay safe", "wellness"],
+    "priority": 6,
+    "response": "**Essential daily health precautions for {userName}:**\n\n**1. Monitor** — Track BP, heart rate (your watch shows 72 bpm ✅), and any symptoms weekly.\n\n**2. Medication** — Take **Telma 40** on schedule; never skip without doctor advice.\n\n**3. Diet** — Low salt, high fibre, regular meal times; limit processed food.\n\n**4. Activity** — 20–30 min walking daily; stop if chest pain or dizziness occurs.\n\n**5. Sleep** — 7–8 hours; consistent bedtime.\n\n**6. Hygiene** — Hand washing, safe drinking water, up-to-date vaccinations per your doctor.\n\n**7. Check-ups** — Annual health review; don't ignore persistent symptoms.\n\nAsk me about specific precautions for **diabetes, heart, monsoon, diet, exercise,** or **medicines** — I'll give detailed guidance."
+  }
+]

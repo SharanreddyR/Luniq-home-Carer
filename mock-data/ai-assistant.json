@@ -1,0 +1,87 @@
+{
+  "assistantName": "Luniq AI",
+  "greeting": "Hello Sharan! I'm Luniq AI, your validated health assistant. I provide specific health precautions, symptom guidance, medication safety, and lab report explanations. How can I help you today?",
+  "disclaimer": "Luniq AI provides general health information only. Always consult your doctor for medical decisions.",
+  "suggestedPrompts": [
+    {
+      "id": "sp-001",
+      "category": "precaution",
+      "label": "BP precautions",
+      "prompt": "What health precautions should I take for high blood pressure?",
+      "icon": "🩺"
+    },
+    {
+      "id": "sp-002",
+      "category": "precaution",
+      "label": "Daily precautions",
+      "prompt": "What are essential daily health precautions I should follow?",
+      "icon": "🛡️"
+    },
+    {
+      "id": "sp-003",
+      "category": "symptom",
+      "label": "Fever guidance",
+      "prompt": "My temperature is 100.4°F. What precautions should I take?",
+      "icon": "🌡️"
+    },
+    {
+      "id": "sp-004",
+      "category": "medicine",
+      "label": "Telma 40 safety",
+      "prompt": "What precautions should I follow while taking Telma 40?",
+      "icon": "💊"
+    },
+    {
+      "id": "sp-005",
+      "category": "precaution",
+      "label": "Monsoon safety",
+      "prompt": "What health precautions should I take during monsoon in Mumbai?",
+      "icon": "🌧️"
+    },
+    {
+      "id": "sp-006",
+      "category": "health-tip",
+      "label": "Heart health",
+      "prompt": "What are 3 simple things I can do today to improve my heart health?",
+      "icon": "❤️"
+    },
+    {
+      "id": "sp-007",
+      "category": "report",
+      "label": "Explain my CBC",
+      "prompt": "Can you explain what my Complete Blood Count results mean?",
+      "icon": "🩸"
+    },
+    {
+      "id": "sp-008",
+      "category": "symptom",
+      "label": "Check symptoms",
+      "prompt": "I've been feeling dizzy and lightheaded for two days. What should I do?",
+      "icon": "📋"
+    }
+  ],
+  "mockResponses": {
+    "symptom": [
+      "Dizziness and lightheadedness can have several common causes:\n\n• **Dehydration** — not drinking enough fluids\n• **Blood pressure changes** — especially when standing up quickly\n• **Medication side effects** — Telma can occasionally cause lightheadedness\n• **Low blood sugar** — if meals are delayed\n\n**Precautions now:**\n1. Sit or lie down immediately when dizzy\n2. Drink a glass of water\n3. Stand up slowly from sitting/lying positions\n4. Check your blood pressure if you have a monitor\n\n⚠️ **Seek immediate care if** you experience chest pain, severe headache, difficulty speaking, or loss of consciousness.",
+      "A temperature of **100.4°F (38°C)** is a low-grade fever.\n\n**Precautions:**\n• Rest and stay hydrated — water, ORS, soup\n• Monitor temperature every 4 hours\n• Paracetamol only if uncomfortable (confirm dose with doctor)\n• Isolate slightly if around elderly family members\n\n**Contact your doctor if:**\n• Fever persists beyond 3 days\n• Temperature rises above 102°F\n• Breathing difficulty or chest pain develops\n\nShall I suggest booking a nurse visit?",
+      "A **persistent cough** precautions:\n\n• Stay hydrated — warm water with honey\n• Avoid cold air, smoke, and dust (you have dust sensitivity)\n• Use a humidifier if air is dry\n• Rest your voice\n\n**See a doctor if:**\n• Cough lasts more than 3 weeks\n• Blood in phlegm or high fever\n• Breathlessness develops",
+      "**Chest discomfort** precautions:\n\n**Call 112 immediately if:** crushing pain, pain to arm/jaw, breathlessness, sweating.\n\n**If mild and brief:** rest, avoid exertion, note triggers, check BP, contact doctor today.\n\n⚠️ Never ignore chest symptoms — when in doubt, seek emergency care.",
+      "**Headache** precautions:\n\n• Drink 2 glasses of water\n• Rest in quiet, dim room 20 minutes\n• Reduce screen time\n• Avoid daily painkiller use without medical advice\n\n**Urgent care if:** sudden severe \"worst\" headache, vision changes, neck stiffness, or after head injury.",
+      "To give you accurate symptom guidance, please share:\n\n• Main symptom and when it started\n• Getting better or worse?\n• Other symptoms (fever, pain, nausea)?\n• Any new medication or food?\n\nFor emergencies, call **112** or use the Luniq Emergency section."
+    ],
+    "medicine": [
+      "Yes, **Metformin** and **Lisinopril** can generally be taken at the same time.\n\n**Precautions:**\n• Take Metformin with meals to reduce stomach upset\n• Stay hydrated on Lisinopril\n• Monitor blood sugar if diabetic\n• Report persistent dry cough to your doctor\n\nNever combine medicines without your doctor's knowledge.",
+      "**Atorvastatin** precautions:\n\n• Take in the evening for best effect\n• Avoid grapefruit juice\n• Report severe muscle pain or dark urine immediately\n• Regular liver tests as advised by doctor\n\nMost side effects are mild — don't stop without medical advice.",
+      "**Telma 40 (Telmisartan)** precautions for {userName}:\n\n• Take at the same time daily — do not skip\n• Rise slowly from bed to avoid dizziness\n• Limit salt and alcohol\n• Don't stop suddenly — BP may spike\n• Report swelling of face/lips or severe dizziness\n\nYour recent BP **128/82** is well controlled — keep going!",
+      "**Missed dose precautions:**\n\n• If remembered within a few hours — take it\n• If near next dose — skip the missed one\n• Never double the dose\n• Set daily phone reminders\n\nWhen in doubt, ask your pharmacist or doctor."
+    ],
+    "health-tip": [
+      "Here are **3 heart-healthy actions** for today:\n\n**1. 🚶 20-minute walk** — especially after meals; your watch tracks steps.\n\n**2. 🧂 Reduce sodium** — avoid extra salt, pickles, packaged snacks (important with Telma 40).\n\n**3. 💧 8 glasses of water** — dehydration affects heart rate and BP.\n\nYour heart rate **72 bpm** is healthy — keep monitoring!",
+      "**Sleep precautions** for better rest:\n\n• Fixed bedtime and wake time\n• No screens 45 min before bed\n• Cool, dark bedroom\n• Avoid caffeine after 2 PM\n• Light stretching before sleep\n\nPersistent insomnia? Review medication timing with your doctor."
+    ],
+    "report": [
+      "Your **Complete Blood Count (CBC)** explained:\n\n**Hemoglobin: 13.2 g/dL** ✅ Normal\n**WBC: 7,200/μL** ✅ Normal immune function\n**Platelets: 245,000/μL** ✅ Normal clotting\n**RBC: 4.5 M/μL** ✅ Normal\n\n**Precaution:** Continue annual CBC monitoring. Discuss any fatigue or unusual bruising with your doctor.",
+      "Your **HbA1c of 6.8%** means:\n\n• Average blood sugar over 3 months\n• Above 6.5% = diabetes range\n• Below 7.0% target = **well controlled** ✅\n\n**Precautions:**\n• Medication adherence\n• Walk after meals\n• Limit refined sugar\n• Weekly fasting glucose checks\n\nDiscuss long-term plan with your doctor."
+    ]
+  }
+}

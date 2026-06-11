@@ -1,0 +1,74 @@
+[
+  {
+    "id": "svc-001",
+    "name": "Personal Hygiene Assistance",
+    "description": "Bathing, grooming, and dressing support with dignity and respect.",
+    "category": "personal_care",
+    "duration": 60,
+    "price": 45,
+    "icon": "shower",
+    "rating": 4.8,
+    "reviewCount": 234,
+    "isPopular": true
+  },
+  {
+    "id": "svc-002",
+    "name": "Medication Management",
+    "description": "Medication reminders, administration, and monitoring by licensed nurses.",
+    "category": "medical",
+    "duration": 30,
+    "price": 55,
+    "icon": "pill",
+    "rating": 4.9,
+    "reviewCount": 189,
+    "isPopular": true
+  },
+  {
+    "id": "svc-003",
+    "name": "Physical Therapy Session",
+    "description": "Personalized exercises to improve mobility, strength, and balance.",
+    "category": "therapy",
+    "duration": 60,
+    "price": 75,
+    "icon": "fitness",
+    "rating": 4.7,
+    "reviewCount": 156,
+    "isPopular": false
+  },
+  {
+    "id": "svc-004",
+    "name": "Companionship Visit",
+    "description": "Social interaction, conversation, and emotional support at home.",
+    "category": "companionship",
+    "duration": 120,
+    "price": 35,
+    "icon": "chat",
+    "rating": 4.9,
+    "reviewCount": 312,
+    "isPopular": true
+  },
+  {
+    "id": "svc-005",
+    "name": "Light Housekeeping",
+    "description": "Laundry, dishes, tidying, and maintaining a clean living environment.",
+    "category": "housekeeping",
+    "duration": 90,
+    "price": 40,
+    "icon": "home",
+    "rating": 4.6,
+    "reviewCount": 98,
+    "isPopular": false
+  },
+  {
+    "id": "svc-006",
+    "name": "Nutrition & Meal Prep",
+    "description": "Healthy meal planning and preparation tailored to dietary needs.",
+    "category": "nutrition",
+    "duration": 90,
+    "price": 50,
+    "icon": "nutrition",
+    "rating": 4.8,
+    "reviewCount": 145,
+    "isPopular": false
+  }
+]

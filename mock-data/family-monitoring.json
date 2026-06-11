@@ -1,0 +1,112 @@
+{
+  "monitoredBy": "Rahul Sharma",
+  "lastSync": "2026-06-11T10:30:00",
+  "patients": [
+    {
+      "id": "patient-001",
+      "name": "Sunita Sharma",
+      "relationship": "Mother",
+      "avatar": "https://i.pravatar.cc/150?u=margaret",
+      "age": 78,
+      "status": "stable",
+      "vitals": {
+        "bloodPressure": { "systolic": 128, "diastolic": 82, "unit": "mmHg" },
+        "heartRate": { "value": 72, "unit": "bpm" },
+        "oxygen": { "value": 98, "unit": "%" },
+        "temperature": { "value": 36.9, "unit": "°C" }
+      },
+      "metrics": {
+        "medicationAdherence": 94,
+        "nurseAttendance": 100,
+        "healthScore": 87
+      },
+      "caregiver": {
+        "name": "Priya Deshmukh",
+        "role": "Registered Nurse",
+        "avatar": "https://i.pravatar.cc/150?u=priya-d",
+        "status": "on_site",
+        "location": "Flat 402, Andheri West, Mumbai",
+        "lastUpdated": "2026-06-11T10:28:00",
+        "distance": "At home"
+      },
+      "weeklyHeartRate": [
+        { "day": "Mon", "value": 74 },
+        { "day": "Tue", "value": 71 },
+        { "day": "Wed", "value": 73 },
+        { "day": "Thu", "value": 70 },
+        { "day": "Fri", "value": 72 },
+        { "day": "Sat", "value": 69 },
+        { "day": "Sun", "value": 72 }
+      ],
+      "weeklyBP": [
+        { "day": "Mon", "systolic": 130, "diastolic": 84 },
+        { "day": "Tue", "systolic": 126, "diastolic": 80 },
+        { "day": "Wed", "systolic": 128, "diastolic": 82 },
+        { "day": "Thu", "systolic": 125, "diastolic": 79 },
+        { "day": "Fri", "systolic": 129, "diastolic": 83 },
+        { "day": "Sat", "systolic": 127, "diastolic": 81 },
+        { "day": "Sun", "systolic": 128, "diastolic": 82 }
+      ],
+      "activities": [
+        {
+          "id": "fa-001",
+          "title": "Morning Vitals Recorded",
+          "description": "BP 128/82, HR 72 bpm — all within normal range",
+          "timestamp": "2026-06-11T09:20:00",
+          "type": "vitals",
+          "icon": "❤️"
+        },
+        {
+          "id": "fa-002",
+          "title": "Medications Administered",
+          "description": "Metformin and Lisinopril taken on schedule",
+          "timestamp": "2026-06-11T09:15:00",
+          "type": "medication",
+          "icon": "💊"
+        },
+        {
+          "id": "fa-003",
+          "title": "Nurse Visit Completed",
+          "description": "Sarah Mitchell completed 30-min morning care routine",
+          "timestamp": "2026-06-11T09:30:00",
+          "type": "visit",
+          "icon": "👩‍⚕️"
+        },
+        {
+          "id": "fa-004",
+          "title": "Light Exercise",
+          "description": "15-minute seated exercises with caregiver assistance",
+          "timestamp": "2026-06-10T15:00:00",
+          "type": "activity",
+          "icon": "🏃"
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-001",
+      "title": "Medication Reminder",
+      "message": "Evening Metformin dose scheduled in 2 hours",
+      "severity": "info",
+      "timestamp": "2026-06-11T10:00:00",
+      "isRead": false
+    },
+    {
+      "id": "alert-002",
+      "title": "Nurse On Site",
+      "message": "Sarah Mitchell arrived for morning care visit",
+      "severity": "info",
+      "timestamp": "2026-06-11T09:00:00",
+      "isRead": true
+    },
+    {
+      "id": "alert-003",
+      "title": "BP Slightly Elevated",
+      "message": "Yesterday's evening reading was 135/88 — monitoring",
+      "severity": "warning",
+      "timestamp": "2026-06-10T20:00:00",
+      "isRead": true
+    }
+  ]
+}

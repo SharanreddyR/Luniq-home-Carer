@@ -1,0 +1,246 @@
+[
+  {
+    "id": "cg-001",
+    "firstName": "Priya",
+    "lastName": "Deshmukh",
+    "avatar": "https://i.pravatar.cc/150?u=priya-d",
+    "title": "Registered Nurse",
+    "specialties": [
+      "Wound Care",
+      "Medication Management",
+      "Vital Signs"
+    ],
+    "rating": 4.9,
+    "reviewCount": 127,
+    "experience": 12,
+    "hourlyRate": 499,
+    "availability": {
+      "monday": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "14:00",
+        "15:00"
+      ],
+      "tuesday": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00"
+      ],
+      "wednesday": [
+        "14:00",
+        "15:00",
+        "16:00"
+      ],
+      "thursday": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "14:00"
+      ],
+      "friday": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "14:00"
+      ],
+      "saturday": [
+        "09:00",
+        "10:00"
+      ],
+      "sunday": []
+    },
+    "certifications": [
+      "RN License (Maharashtra)",
+      "BLS Certified",
+      "First Aid"
+    ],
+    "languages": [
+      "English",
+      "Marathi"
+    ],
+    "bio": "Dedicated registered nurse with 12 years of home healthcare experience across Mumbai. Specializing in elderly care and chronic disease management.",
+    "isVerified": true
+  },
+  {
+    "id": "cg-002",
+    "firstName": "Rajesh",
+    "lastName": "Patel",
+    "avatar": "https://i.pravatar.cc/150?u=rajesh-p",
+    "title": "Physical Therapist",
+    "specialties": [
+      "Mobility Training",
+      "Fall Prevention",
+      "Rehabilitation"
+    ],
+    "rating": 4.8,
+    "reviewCount": 89,
+    "experience": 8,
+    "hourlyRate": 699,
+    "availability": {
+      "monday": [
+        "10:00",
+        "11:00",
+        "14:00"
+      ],
+      "tuesday": [
+        "08:00",
+        "09:00",
+        "10:00"
+      ],
+      "wednesday": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00"
+      ],
+      "thursday": [
+        "14:00",
+        "15:00",
+        "16:00"
+      ],
+      "friday": [
+        "08:00",
+        "09:00"
+      ],
+      "saturday": [
+        "10:00",
+        "11:00"
+      ],
+      "sunday": []
+    },
+    "certifications": [
+      "BPT",
+      "Geriatric PT Specialist"
+    ],
+    "languages": [
+      "English",
+      "Gujarati"
+    ],
+    "bio": "Licensed physiotherapist focused on helping seniors maintain independence through personalized mobility programs at home.",
+    "isVerified": true
+  },
+  {
+    "id": "cg-003",
+    "firstName": "Anjali",
+    "lastName": "Nair",
+    "avatar": "https://i.pravatar.cc/150?u=anjali-n",
+    "title": "Certified Nursing Assistant",
+    "specialties": [
+      "Personal Care",
+      "Companionship",
+      "Meal Preparation"
+    ],
+    "rating": 4.7,
+    "reviewCount": 156,
+    "experience": 6,
+    "hourlyRate": 399,
+    "availability": {
+      "monday": [
+        "06:00",
+        "07:00",
+        "08:00",
+        "16:00",
+        "17:00"
+      ],
+      "tuesday": [
+        "06:00",
+        "07:00",
+        "08:00"
+      ],
+      "wednesday": [
+        "06:00",
+        "07:00",
+        "16:00",
+        "17:00",
+        "18:00"
+      ],
+      "thursday": [
+        "06:00",
+        "07:00",
+        "08:00"
+      ],
+      "friday": [
+        "06:00",
+        "07:00",
+        "08:00",
+        "16:00"
+      ],
+      "saturday": [
+        "08:00",
+        "09:00",
+        "10:00"
+      ],
+      "sunday": [
+        "08:00",
+        "09:00"
+      ]
+    },
+    "certifications": [
+      "GNM Certified",
+      "BLS Certified"
+    ],
+    "languages": [
+      "English",
+      "Malayalam"
+    ],
+    "bio": "Compassionate care assistant providing warm, personalized care with a focus on dignity and comfort for every client.",
+    "isVerified": true
+  },
+  {
+    "id": "cg-004",
+    "firstName": "Suresh",
+    "lastName": "Iyer",
+    "avatar": "https://i.pravatar.cc/150?u=suresh-i",
+    "title": "Occupational Therapist",
+    "specialties": [
+      "Daily Living Skills",
+      "Cognitive Support",
+      "Home Safety"
+    ],
+    "rating": 4.9,
+    "reviewCount": 72,
+    "experience": 10,
+    "hourlyRate": 599,
+    "availability": {
+      "monday": [
+        "09:00",
+        "10:00",
+        "11:00"
+      ],
+      "tuesday": [
+        "14:00",
+        "15:00",
+        "16:00"
+      ],
+      "wednesday": [
+        "09:00",
+        "10:00"
+      ],
+      "thursday": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "14:00"
+      ],
+      "friday": [
+        "14:00",
+        "15:00"
+      ],
+      "saturday": [],
+      "sunday": []
+    },
+    "certifications": [
+      "BOT License",
+      "Dementia Care Specialist"
+    ],
+    "languages": [
+      "English",
+      "Tamil"
+    ],
+    "bio": "Experienced occupational therapist helping clients adapt their homes and routines for safer, more independent living.",
+    "isVerified": true
+  }
+]
