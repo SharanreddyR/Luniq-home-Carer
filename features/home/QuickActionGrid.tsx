@@ -1,84 +1,129 @@
 import { useState } from 'react';
-import { View, Pressable } from 'react-native';
+import { View, Pressable, Image, type ImageSourcePropType } from 'react-native';
+import { LinearGradient } from 'expo-linear-gradient';
 import { useTypedRouter } from '@/hooks/useTypedRouter';
 import Animated, {
-  useSharedValue,
   useAnimatedStyle,
+  useSharedValue,
   withSpring,
 } from 'react-native-reanimated';
 
 import { Text } from '@/components/ui';
 import { AppIcon, type AppIconName } from '@/components/icons';
+import { APP_COLORS } from '@/constants/appColors';
+import { getQuickActionImage } from '@/constants/quickActions';
 import { useTheme } from '@/hooks/useTheme';
 import type { QuickAction } from '@/types/dashboard';
 
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
 
-const COLS = 4;
-const H_GAP = 10;
-const V_GAP = 10;
-const TILE_HEIGHT = 104;
+const COLS = 2;
+const H_GAP = 14;
+const V_GAP = 14;
+const IMAGE_HEIGHT = 132;
 
-function ActionTile({
-  action,
-  tileWidth,
-}: {
-  action: QuickAction;
-  tileWidth: number;
-}) {
+function ServiceActionCard({ action, width }: { action: QuickAction; width: number }) {
   const router = useTypedRouter();
   const { tokens } = useTheme();
   const scale = useSharedValue(1);
+  const iconName = (action.icon as AppIconName) || 'home';
+  const imageSource: ImageSourcePropType = getQuickActionImage(action.id);
+  const badgeColor = action.isEmergency ? '#DC2626' : APP_COLORS.accent;
 
   const animatedStyle = useAnimatedStyle(() => ({
     transform: [{ scale: scale.value }],
   }));
 
-  const iconName = (action.icon as AppIconName) || 'home';
-
   return (
     <AnimatedPressable
       onPress={() => router.push(action.route)}
       accessibilityRole="button"
-      accessibilityLabel={action.label}
+      accessibilityLabel={`${action.label}, ${action.subtitle}`}
       onPressIn={() => {
-        scale.value = withSpring(0.94, { damping: 15 });
+        scale.value = withSpring(0.97, { damping: 18 });
       }}
       onPressOut={() => {
-        scale.value = withSpring(1, { damping: 15 });
+        scale.value = withSpring(1, { damping: 18 });
       }}
-      style={[animatedStyle, { width: tileWidth, height: TILE_HEIGHT }]}
+      style={[animatedStyle, { width }]}
     >
       <View
-        className="h-full items-center justify-center rounded-card"
         style={{
-          backgroundColor: action.isEmergency ? action.bgColor : '#FFFFFF',
-          borderWidth: action.isEmergency ? 1.5 : 1,
-          borderColor: action.isEmergency ? action.color : '#E5E7EB',
-          paddingVertical: 10,
-          paddingHorizontal: 4,
-          ...tokens.shadows.sm,
+          borderRadius: 20,
+          backgroundColor: APP_COLORS.cardBg,
+          overflow: 'hidden',
+          borderWidth: 1,
+          borderColor: action.isEmergency ? '#FECACA' : APP_COLORS.headerBorder,
+          ...tokens.shadows.lg,
         }}
       >
-        <View
-          className="mb-1.5 h-10 w-10 items-center justify-center rounded-xl"
-          style={{ backgroundColor: action.bgColor }}
-        >
-          <AppIcon name={iconName} size={20} color={action.color} />
+        <View style={{ height: IMAGE_HEIGHT, backgroundColor: APP_COLORS.chipBg }}>
+          <Image
+            source={imageSource}
+            style={{ width: '100%', height: IMAGE_HEIGHT }}
+            resizeMode="cover"
+          />
+          <LinearGradient
+            colors={['transparent', 'rgba(15, 23, 42, 0.55)']}
+            style={{
+              position: 'absolute',
+              left: 0,
+              right: 0,
+              bottom: 0,
+              height: 56,
+            }}
+          />
         </View>
-        <Text
-          variant="caption"
-          className="text-center"
-          numberOfLines={2}
+
+        <View
           style={{
-            color: action.isEmergency ? action.color : '#1F2937',
-            fontWeight: action.isEmergency ? '700' : '600',
-            fontSize: 10,
-            lineHeight: 13,
+            paddingHorizontal: 16,
+            paddingTop: 14,
+            paddingBottom: 16,
+            minHeight: 96,
+            backgroundColor: APP_COLORS.cardBg,
           }}
         >
-          {action.label}
-        </Text>
+          <Text
+            variant="label"
+            numberOfLines={1}
+            style={{ color: APP_COLORS.text, fontWeight: '900', fontSize: 16 }}
+          >
+            {action.label}
+          </Text>
+          <Text
+            variant="caption"
+            numberOfLines={2}
+            style={{
+              color: APP_COLORS.textMuted,
+              marginTop: 5,
+              lineHeight: 19,
+              paddingRight: 48,
+              fontWeight: '500',
+            }}
+          >
+            {action.subtitle}
+          </Text>
+
+          <View
+            style={{
+              position: 'absolute',
+              bottom: 14,
+              right: 14,
+              width: 40,
+              height: 40,
+              borderRadius: 20,
+              backgroundColor: badgeColor,
+              alignItems: 'center',
+              justifyContent: 'center',
+              borderWidth: 3,
+              borderColor: '#FFFFFF',
+              ...tokens.shadows.md,
+            }}
+          >
+            <AppIcon name={iconName} size={18} color="#FFFFFF" />
+          </View>
+        </View>
       </View>
     </AnimatedPressable>
   );
@@ -90,10 +135,8 @@ interface QuickActionGridProps {
 
 export function QuickActionGrid({ actions }: QuickActionGridProps) {
   const [containerWidth, setContainerWidth] = useState(0);
-  const tileWidth =
-    containerWidth > 0
-      ? (containerWidth - H_GAP * (COLS - 1)) / COLS
-      : 0;
+  const cardWidth =
+    containerWidth > 0 ? (containerWidth - H_GAP * (COLS - 1)) / COLS : 0;
 
   const rows: QuickAction[][] = [];
   for (let i = 0; i < actions.length; i += COLS) {
@@ -101,9 +144,7 @@ export function QuickActionGrid({ actions }: QuickActionGridProps) {
   }
 
   return (
-    <View
-      onLayout={(e) => setContainerWidth(e.nativeEvent.layout.width)}
-    >
+    <View onLayout={(e) => setContainerWidth(e.nativeEvent.layout.width)}>
       {rows.map((row, rowIndex) => (
         <View
           key={`row-${rowIndex}`}
@@ -114,11 +155,11 @@ export function QuickActionGrid({ actions }: QuickActionGridProps) {
           }}
         >
           {row.map((action) => (
-            <ActionTile key={action.id} action={action} tileWidth={tileWidth} />
+            <ServiceActionCard key={action.id} action={action} width={cardWidth} />
           ))}
           {row.length < COLS &&
             Array.from({ length: COLS - row.length }).map((_, i) => (
-              <View key={`spacer-${i}`} style={{ width: tileWidth, height: TILE_HEIGHT }} />
+              <View key={`spacer-${i}`} style={{ width: cardWidth }} />
             ))}
         </View>
       ))}

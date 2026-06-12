@@ -41,15 +41,17 @@
   "quickActions": [
     {
       "id": "qa-001",
-      "label": "Book Nurse",
+      "label": "Nurse Visits",
+      "subtitle": "Home nursing care",
       "icon": "nurse",
       "route": "/services/nurse-at-home",
-      "color": "#2F80ED",
-      "bgColor": "#EBF3FE"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-002",
-      "label": "Doctor Visit",
+      "label": "Doctor Visits",
+      "subtitle": "Home doctor visits",
       "icon": "doctor",
       "route": "/services/doctor-home-visit",
       "color": "#27AE60",
@@ -58,78 +60,88 @@
     {
       "id": "qa-003",
       "label": "Video Consult",
+      "subtitle": "Online consultation",
       "icon": "video",
       "route": "/services/video-consultation",
-      "color": "#8B5CF6",
-      "bgColor": "#F3E8FF"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-004",
-      "label": "Lab Test",
+      "label": "Lab Tests",
+      "subtitle": "Home sample collection",
       "icon": "lab",
       "route": "/services/lab-test-at-home",
-      "color": "#06B6D4",
-      "bgColor": "#CFFAFE"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-005",
       "label": "Rent Equipment",
+      "subtitle": "Medical devices on rent",
       "icon": "equipment",
       "route": "/services/medical-equipment-rental",
-      "color": "#6366F1",
-      "bgColor": "#EEF2FF"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-006",
       "label": "Buy Equipment",
+      "subtitle": "Purchase medical devices",
       "icon": "equipment-buy",
       "route": "/services/medical-equipment-purchase",
-      "color": "#7C3AED",
-      "bgColor": "#F3E8FF"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-007",
       "label": "Order Medicines",
+      "subtitle": "Doorstep medicine delivery",
       "icon": "medicine",
       "route": "/services/medicine-purchase",
-      "color": "#059669",
-      "bgColor": "#D1FAE5"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-008",
       "label": "Physiotherapy",
+      "subtitle": "Home rehab sessions",
       "icon": "physio",
       "route": "/services/physiotherapy",
-      "color": "#F59E0B",
-      "bgColor": "#FEF3C7"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-009",
       "label": "Health Records",
+      "subtitle": "Your medical vault",
       "icon": "records",
       "route": "/health-records",
-      "color": "#1A73E8",
-      "bgColor": "#E8F0FE"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-010",
       "label": "Device Hub",
+      "subtitle": "Wearables & health IoT",
       "icon": "wearables",
       "route": "/wearables",
-      "color": "#0891B2",
-      "bgColor": "#E0F7FA"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-011",
       "label": "Luniq AI",
+      "subtitle": "Health assistant chat",
       "icon": "ai",
       "route": "/ai-assistant",
-      "color": "#2F80ED",
-      "bgColor": "#EBF3FE"
+      "color": "#27AE60",
+      "bgColor": "#E8F8EF"
     },
     {
       "id": "qa-012",
       "label": "Emergency SOS",
+      "subtitle": "Immediate emergency help",
       "icon": "sos",
       "route": "/emergency",
       "color": "#EB5757",

@@ -11,10 +11,12 @@ export interface VitalSign {
 export interface QuickAction {
   id: string;
   label: string;
+  subtitle: string;
   icon: string;
   route: string;
   color: string;
   bgColor: string;
+  image?: string;
   isEmergency?: boolean;
 }
 

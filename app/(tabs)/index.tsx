@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { useTypedRouter } from '@/hooks/useTypedRouter';
 
-import { Screen, SectionHeader, DashboardSkeleton } from '@/components/ui';
+import { Screen, SectionHeader, DashboardSkeleton, Text } from '@/components/ui';
+import { APP_COLORS } from '@/constants/appColors';
 import { AnimatedSection } from '@/components/animations/AnimatedSection';
 import { WelcomeHeader } from '@/features/home/WelcomeHeader';
 import { HealthSummaryCard } from '@/features/home/HealthSummaryCard';
@@ -69,12 +70,28 @@ export default function HomeScreen() {
         <HealthSummaryCard vitals={dashboard.vitals} />
       </AnimatedSection>
 
-      {/* 3. Quick Action Grid */}
+      {/* 3. Quick Actions — reference-style service cards */}
       <AnimatedSection index={2} className="mb-8">
-        <SectionHeader
-          title="Quick Actions"
-          subtitle="Book care services instantly"
-        />
+        <View className="mb-5">
+          <View className="flex-row items-center justify-between">
+            <View className="flex-1">
+              <Text variant="h3" style={{ color: APP_COLORS.bannerText, fontWeight: '900' }}>
+                Quick Actions
+              </Text>
+              <Text variant="bodySmall" style={{ color: APP_COLORS.textMuted, marginTop: 4 }}>
+                Premium home healthcare — book in one tap
+              </Text>
+            </View>
+            <View
+              className="rounded-full px-3 py-1.5"
+              style={{ backgroundColor: APP_COLORS.accentLight }}
+            >
+              <Text variant="caption" style={{ color: APP_COLORS.accentDark, fontWeight: '800' }}>
+                {dashboard.quickActions.length} Services
+              </Text>
+            </View>
+          </View>
+        </View>
         <QuickActionGrid actions={dashboard.quickActions} />
       </AnimatedSection>
 
