@@ -35,10 +35,14 @@
   "devDependencies": {
     "@types/react": "~19.1.10",
     "babel-preset-expo": "~54.0.10",
+    "sharp": "^0.35.1",
     "typescript": "~5.9.2"
   },
   "scripts": {
     "start": "expo start",
+    "start:fast": "expo start --lan",
+    "start:clear": "expo start --clear",
+    "compress-images": "node scripts/compress-images.mjs",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web"

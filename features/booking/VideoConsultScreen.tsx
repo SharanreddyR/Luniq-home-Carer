@@ -9,10 +9,8 @@ import { useTypedRouter } from '@/hooks/useTypedRouter';
 import { useService, useServiceProviders, useTimeSlots } from '@/hooks/useServiceBooking';
 import { APP_COLORS } from '@/constants/appColors';
 import { getServiceTheme } from '@/constants/serviceThemes';
-import { HEALTHCARE_SERVICES } from '@/constants/services';
 import { useBookingStore } from '@/store/useBookingStore';
 import { formatCurrency } from '@/utils/format';
-import { ServiceBanner } from './ServiceBanner';
 import { ScheduleVisitPicker } from './ScheduleVisitPicker';
 import { BookingCTA } from './BookingCTA';
 import { VideoDoctorCard } from './VideoDoctorCard';
@@ -22,8 +20,6 @@ const SERVICE_ID = 'video-consultation' as const;
 export function VideoConsultScreen() {
   const router = useTypedRouter();
   const theme = getServiceTheme(SERVICE_ID);
-  const service = HEALTHCARE_SERVICES[SERVICE_ID];
-
   const {
     providerId,
     selectedDate,
@@ -77,11 +73,7 @@ export function VideoConsultScreen() {
           onBack={() => router.back()}
         />
 
-        <AnimatedSection index={0} className="mt-2">
-          <ServiceBanner service={service} compact />
-        </AnimatedSection>
-
-        <AnimatedSection index={1} className="mb-5 mt-4">
+        <AnimatedSection index={0} className="mb-5 mt-4">
           <View
             className="flex-row items-center rounded-card px-4 py-3"
             style={{
@@ -107,7 +99,7 @@ export function VideoConsultScreen() {
           </View>
         </AnimatedSection>
 
-        <AnimatedSection index={2} className="mb-6">
+        <AnimatedSection index={1} className="mb-6">
           <SectionHeader
             title="Registered Doctors"
             subtitle={`${availableCount} verified consultants available online`}
@@ -128,7 +120,7 @@ export function VideoConsultScreen() {
           )}
         </AnimatedSection>
 
-        <AnimatedSection index={3} className="mb-6">
+        <AnimatedSection index={2} className="mb-6">
           <ScheduleVisitPicker
             selectedDate={selectedDate}
             selectedSlot={selectedSlot}
@@ -141,7 +133,7 @@ export function VideoConsultScreen() {
         </AnimatedSection>
 
         {selectedDoctor && (
-          <AnimatedSection index={4} className="mb-4">
+          <AnimatedSection index={3} className="mb-4">
             <View
               className="rounded-card px-4 py-3"
               style={{

@@ -24,7 +24,6 @@ import { useCartStore } from '@/store/useCartStore';
 import { getProviderRate } from '@/utils/booking';
 import { formatCurrency } from '@/utils/format';
 import type { ServiceId } from '@/types/serviceBooking';
-import { ServiceBanner } from './ServiceBanner';
 import { LocationSearch } from './LocationSearch';
 import { NearbyProviders } from './NearbyProviders';
 import { ServiceDetailsSection } from './ServiceDetailsSection';
@@ -207,11 +206,7 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
           onBack={() => router.back()}
         />
 
-        <AnimatedSection index={0} className="mt-2">
-          <ServiceBanner service={service} compact />
-        </AnimatedSection>
-
-        <AnimatedSection index={1} className="mb-5 mt-4">
+        <AnimatedSection index={0} className="mb-5 mt-4">
           <LocationSearch
             value={location}
             onChangeText={setLocation}
@@ -220,7 +215,7 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
         </AnimatedSection>
 
         {supportsInstantBooking && !isAmbulance && !isBuyService && (
-          <AnimatedSection index={2} className="mb-5">
+          <AnimatedSection index={1} className="mb-5">
             <SectionHeader
               title="Booking Type"
               subtitle="Different nurses & rates per mode"
@@ -236,7 +231,7 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
         )}
 
         {isBuyService && (
-          <AnimatedSection index={2} className="mb-6">
+          <AnimatedSection index={1} className="mb-6">
             <SectionHeader
               title={isMedicine ? 'Medicine Store' : 'Medical Equipment Store'}
               subtitle="10 products · Add to cart & checkout"
@@ -310,7 +305,7 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
         )}
 
         {!isBuyService && (
-          <AnimatedSection index={5} className="mb-4">
+          <AnimatedSection index={4} className="mb-4">
             <SectionHeader title="Service Details" />
             <ServiceDetailsSection service={service} />
           </AnimatedSection>

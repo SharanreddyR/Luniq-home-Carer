@@ -1,4 +1,4 @@
-import { View } from 'react-native';
+import { View, ActivityIndicator } from 'react-native';
 import LottieView from 'lottie-react-native';
 
 import { Text } from './Text';
@@ -17,7 +17,7 @@ const sizeMap = { sm: 48, md: 80, lg: 120 };
 
 export function LoadingState({
   message = 'Loading your care data...',
-  variant = 'lottie',
+  variant = 'spinner',
   fullScreen = false,
   size = 'md',
 }: LoadingStateProps) {
@@ -38,15 +38,7 @@ export function LoadingState({
           style={{ width: dimension, height: dimension }}
         />
       ) : (
-        <View
-          className="rounded-full border-2"
-          style={{
-            width: dimension / 2,
-            height: dimension / 2,
-            borderColor: colors.primaryLight,
-            borderTopColor: colors.primary,
-          }}
-        />
+        <ActivityIndicator size={size === 'sm' ? 'small' : 'large'} color={colors.primary} />
       )}
 
       {message && (

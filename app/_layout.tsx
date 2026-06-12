@@ -71,12 +71,16 @@ export default function RootLayout() {
   useEffect(() => {
     if (loaded) {
       SplashScreen.hideAsync();
+      return;
     }
-  }, [loaded]);
 
-  if (!loaded) {
-    return null;
-  }
+    // Don't block the app on slow font loads — hide splash quickly
+    const timeout = setTimeout(() => {
+      SplashScreen.hideAsync();
+    }, 300);
+
+    return () => clearTimeout(timeout);
+  }, [loaded]);
 
   return (
     <AppProviders>
