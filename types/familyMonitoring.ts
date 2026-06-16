@@ -6,6 +6,7 @@ export interface PatientVitals {
   heartRate: { value: number; unit: string };
   oxygen: { value: number; unit: string };
   temperature: { value: number; unit: string };
+  ecg: { value: string; unit: string };
 }
 
 export interface PatientMetrics {

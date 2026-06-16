@@ -13,7 +13,8 @@
         "bloodPressure": { "systolic": 128, "diastolic": 82, "unit": "mmHg" },
         "heartRate": { "value": 72, "unit": "bpm" },
         "oxygen": { "value": 98, "unit": "%" },
-        "temperature": { "value": 36.9, "unit": "°C" }
+        "temperature": { "value": 36.9, "unit": "°C" },
+        "ecg": { "value": "72", "unit": "bpm · Normal Sinus" }
       },
       "metrics": {
         "medicationAdherence": 94,

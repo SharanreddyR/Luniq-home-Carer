@@ -3,6 +3,8 @@ import Svg, { Path } from 'react-native-svg';
 
 import { Text, Avatar } from '@/components/ui';
 import { AppIcon } from '@/components/icons';
+import { APP_NAME } from '@/constants/app';
+import { APP_COLORS } from '@/constants/appColors';
 import { useTheme } from '@/hooks/useTheme';
 
 function NotificationIcon({ color }: { color: string }) {
@@ -34,6 +36,7 @@ interface WelcomeHeaderProps {
   hasInsurance?: boolean;
   onNotificationPress?: () => void;
   onInsurancePress?: () => void;
+  onSOSPress?: () => void;
   onProfilePress?: () => void;
 }
 
@@ -82,6 +85,7 @@ export function WelcomeHeader({
   hasInsurance = false,
   onNotificationPress,
   onInsurancePress,
+  onSOSPress,
   onProfilePress,
 }: WelcomeHeaderProps) {
   const { colors } = useTheme();
@@ -90,7 +94,21 @@ export function WelcomeHeader({
     hour < 12 ? 'Good Morning' : hour < 17 ? 'Good Afternoon' : 'Good Evening';
 
   return (
-    <View className="flex-row items-center justify-between pt-2">
+    <View className="pt-2">
+      <Text
+        variant="caption"
+        style={{
+          color: APP_COLORS.accent,
+          fontSize: 10,
+          lineHeight: 13,
+          fontWeight: '600',
+          letterSpacing: 0.2,
+        }}
+      >
+        {APP_NAME}
+      </Text>
+
+      <View className="mt-1.5 flex-row items-center justify-between">
       <View className="flex-1">
         <Text variant="bodySmall" color="muted">
           {greeting} 👋
@@ -111,6 +129,31 @@ export function WelcomeHeader({
           >
             <AppIcon name="insurance" size={22} color={colors.text} />
           </HeaderIconButton>
+        )}
+
+        {onSOSPress && (
+          <Pressable
+            onPress={onSOSPress}
+            className="active:opacity-80"
+            hitSlop={8}
+            accessibilityLabel="Emergency SOS"
+          >
+            <View
+              className="h-11 w-11 items-center justify-center rounded-xl"
+              style={{
+                backgroundColor: '#FEE2E2',
+                borderWidth: 1.5,
+                borderColor: '#F87171',
+              }}
+            >
+              <Text
+                variant="caption"
+                style={{ color: '#DC2626', fontSize: 11, fontWeight: '900', letterSpacing: 0.4 }}
+              >
+                SOS
+              </Text>
+            </View>
+          </Pressable>
         )}
 
         <HeaderIconButton
@@ -144,6 +187,7 @@ export function WelcomeHeader({
             showBadge
           />
         </Pressable>
+      </View>
       </View>
     </View>
   );

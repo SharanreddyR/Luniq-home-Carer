@@ -1,4 +1,4 @@
-export const APP_NAME = 'Luniq HomeCare';
+export const APP_NAME = 'Luniq Home Care';
 export const APP_TAGLINE = 'Compassionate Care, Delivered Home';
 export const APP_VERSION = '1.0.0';
 

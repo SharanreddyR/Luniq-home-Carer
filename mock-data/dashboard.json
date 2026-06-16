@@ -36,6 +36,15 @@
       "status": "normal",
       "icon": "temp",
       "trend": "stable"
+    },
+    {
+      "id": "v-005",
+      "label": "ECG Tracking",
+      "value": "72",
+      "unit": "bpm · Normal Sinus",
+      "status": "normal",
+      "icon": "ecg",
+      "trend": "stable"
     }
   ],
   "quickActions": [
@@ -122,7 +131,7 @@
     },
     {
       "id": "qa-010",
-      "label": "Device Hub",
+      "label": "Connect Device",
       "subtitle": "Wearables & health IoT",
       "icon": "wearables",
       "route": "/wearables",
@@ -140,13 +149,12 @@
     },
     {
       "id": "qa-012",
-      "label": "Emergency SOS",
-      "subtitle": "Immediate emergency help",
-      "icon": "sos",
-      "route": "/emergency",
+      "label": "Book Available Ambulance",
+      "subtitle": "Nearby ambulances with route fare",
+      "icon": "ambulance",
+      "route": "/services/ambulance-booking",
       "color": "#EB5757",
-      "bgColor": "#FDEEEE",
-      "isEmergency": true
+      "bgColor": "#FDEEEE"
     }
   ],
   "healthActivities": [

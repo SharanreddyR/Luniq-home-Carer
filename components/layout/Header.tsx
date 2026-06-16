@@ -2,6 +2,7 @@ import { View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 
 import { Text } from '@/components/ui';
+import { APP_NAME } from '@/constants/app';
 
 interface HeaderProps {
   title: string;
@@ -57,7 +58,7 @@ export function GreetingHeader({
         style={{ marginTop: 20, borderRadius: 18, padding: 20, overflow: 'hidden' }}
       >
         <Text variant="overline" style={{ color: 'rgba(255,255,255,0.75)' }}>
-          LUNIQ HOMECARE
+          {APP_NAME.toUpperCase()}
         </Text>
         <Text variant="h4" style={{ color: '#FFFFFF', marginTop: 6 }}>
           Compassionate care, delivered home

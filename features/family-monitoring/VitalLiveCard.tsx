@@ -2,9 +2,10 @@ import { View } from 'react-native';
 import Svg, { Path, Circle, Rect } from 'react-native-svg';
 
 import { Text, Card } from '@/components/ui';
+import { ECGVitalCard } from '@/components/vitals/ECGVitalCard';
 import { VITAL_COLORS } from '@/constants/familyMonitoring';
 
-type VitalType = 'heartRate' | 'bloodPressure' | 'oxygen' | 'temperature';
+type VitalType = 'heartRate' | 'bloodPressure' | 'oxygen' | 'temperature' | 'ecg';
 
 interface VitalLiveCardProps {
   type: VitalType;
@@ -22,6 +23,7 @@ const vitalConfig: Record<
   bloodPressure: { label: 'Blood Pressure', color: VITAL_COLORS.bloodPressure, icon: 'bloodPressure' },
   oxygen: { label: 'Oxygen', color: VITAL_COLORS.oxygen, icon: 'oxygen' },
   temperature: { label: 'Temperature', color: VITAL_COLORS.temperature, icon: 'temperature' },
+  ecg: { label: 'ECG', color: VITAL_COLORS.ecg, icon: 'ecg' },
 };
 
 function VitalIcon({ type, color }: { type: VitalType; color: string }) {
@@ -50,6 +52,18 @@ function VitalIcon({ type, color }: { type: VitalType; color: string }) {
           <Path d="M8 12h8" stroke={color} strokeWidth={2} />
         </Svg>
       );
+    case 'ecg':
+      return (
+        <Svg width={s} height={s} viewBox="0 0 24 24" fill="none">
+          <Path
+            d="M2 12H6L8 6L12 18L16 8L18 12H22"
+            stroke={color}
+            strokeWidth={2}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </Svg>
+      );
     default:
       return (
         <Svg width={s} height={s} viewBox="0 0 24 24" fill="none">
@@ -72,6 +86,23 @@ export function VitalLiveCard({
 }: VitalLiveCardProps) {
   const config = vitalConfig[type];
   const trendIcon = trend === 'up' ? '↑' : trend === 'down' ? '↓' : '→';
+
+  if (type === 'ecg') {
+    return (
+      <ECGVitalCard
+        label={config.label}
+        value={value}
+        unit={unit}
+        status="normal"
+        color={config.color}
+        backgroundColor={`${config.color}14`}
+        cardBackgroundColor="#FFFFFF"
+        borderColor={`${config.color}22`}
+        live
+        compact
+      />
+    );
+  }
 
   return (
     <Card variant="elevated" padding="sm" className="min-w-[46%] flex-1">

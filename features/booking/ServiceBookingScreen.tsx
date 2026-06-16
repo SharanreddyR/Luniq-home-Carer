@@ -25,7 +25,10 @@ import { getProviderRate } from '@/utils/booking';
 import { formatCurrency } from '@/utils/format';
 import type { ServiceId } from '@/types/serviceBooking';
 import { LocationSearch } from './LocationSearch';
+import { AmbulanceRoutePicker } from './AmbulanceRoutePicker';
+import { AmbulanceProviders } from './AmbulanceProviders';
 import { NearbyProviders } from './NearbyProviders';
+import { calculateAmbulanceFare } from '@/utils/ambulanceFare';
 import { ServiceDetailsSection } from './ServiceDetailsSection';
 import { ScheduleVisitPicker } from './ScheduleVisitPicker';
 import { BookingCTA } from './BookingCTA';
@@ -35,6 +38,8 @@ import { EcommerceProductGrid } from './EcommerceProductGrid';
 import { CartCheckoutBar } from './CartCheckoutBar';
 
 const INDIAN_DEFAULT_LOCATION = 'Flat 402, Andheri West, Mumbai, Maharashtra 400058';
+const DEMO_AMBULANCE_PICKUP = 'BTM Layout, Bengaluru, Karnataka';
+const DEMO_AMBULANCE_DROP = 'Silk Board Junction, Bengaluru, Karnataka';
 
 const PROVIDER_LABELS: Partial<Record<ServiceId, string>> = {
   'nurse-at-home': 'Nurse',
@@ -54,6 +59,7 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
   const theme = getServiceTheme(serviceId);
   const {
     location,
+    dropLocation,
     providerId,
     selectedDate,
     selectedSlot,
@@ -61,6 +67,7 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
     catalogMode,
     selectedProductId,
     setLocation,
+    setDropLocation,
     setProviderId,
     setSelectedDate,
     setSelectedSlot,
@@ -106,10 +113,12 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
     setBookingType('instant');
     if (isBuyService) clearCart();
     setLocation('');
+    setDropLocation('');
   }, [
     serviceId,
     setServiceId,
     setLocation,
+    setDropLocation,
     isBuyService,
     isMedicine,
     setCatalogMode,
@@ -154,6 +163,11 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
       ? selectedProduct?.rentPricePerDay
       : selectedProduct?.purchasePrice;
 
+  const ambulanceFare =
+    isAmbulance && selectedProvider && location.trim() && dropLocation.trim()
+      ? calculateAmbulanceFare(location, dropLocation, selectedProvider)
+      : null;
+
   const providerRate = selectedProvider
     ? getProviderRate(selectedProvider, bookingType)
     : null;
@@ -164,15 +178,22 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
       ? selectedProduct
         ? (catalogPrice ?? service.basePrice)
         : null
-      : providerRate;
+      : isAmbulance
+        ? (ambulanceFare?.fare ?? null)
+        : providerRate;
 
   const canBook = isBuyService
     ? cartItemCount > 0
     : isRentService
       ? !!selectedProductId && !!providerId
-      : isInstant
-        ? !!selectedProvider && selectedProvider.availability !== 'offline'
-        : !!selectedProvider && !!selectedDate && !!selectedSlot;
+      : isAmbulance
+        ? !!location.trim() &&
+          !!dropLocation.trim() &&
+          !!selectedProvider &&
+          selectedProvider.availability !== 'offline'
+        : isInstant
+          ? !!selectedProvider && selectedProvider.availability !== 'offline'
+          : !!selectedProvider && !!selectedDate && !!selectedSlot;
 
   const bookLabel = isBuyService
     ? isMedicine
@@ -180,8 +201,8 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
       : 'Checkout Equipment'
     : isRentService
       ? 'Rent Equipment'
-      : serviceId === 'ambulance-booking'
-        ? 'Request Ambulance (108)'
+      : isAmbulance
+        ? 'Book Available Ambulance'
         : isInstant
           ? `Book ${providerLabel} Instantly`
           : `Schedule ${providerLabel} Visit`;
@@ -207,11 +228,24 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
         />
 
         <AnimatedSection index={0} className="mb-5 mt-4">
-          <LocationSearch
-            value={location}
-            onChangeText={setLocation}
-            onUseCurrentLocation={() => setLocation(INDIAN_DEFAULT_LOCATION)}
-          />
+          {isAmbulance ? (
+            <AmbulanceRoutePicker
+              pickup={location}
+              drop={dropLocation}
+              onPickupChange={setLocation}
+              onDropChange={setDropLocation}
+              onUseDemoRoute={() => {
+                setLocation(DEMO_AMBULANCE_PICKUP);
+                setDropLocation(DEMO_AMBULANCE_DROP);
+              }}
+            />
+          ) : (
+            <LocationSearch
+              value={location}
+              onChangeText={setLocation}
+              onUseCurrentLocation={() => setLocation(INDIAN_DEFAULT_LOCATION)}
+            />
+          )}
         </AnimatedSection>
 
         {supportsInstantBooking && !isAmbulance && !isBuyService && (
@@ -224,6 +258,12 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
               value={bookingType}
               onChange={setBookingType}
               providerLabel={providerLabel}
+              instantLabel={
+                serviceId === 'nurse-at-home' ? 'Instant Nurse Care taker' : undefined
+              }
+              scheduledLabel={
+                serviceId === 'nurse-at-home' ? 'Nurse care taker' : undefined
+              }
               accentColor={theme.accent}
               chipBg={theme.chipBg}
             />
@@ -258,7 +298,21 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
           </AnimatedSection>
         )}
 
-        {!isBuyService && (
+        {!isBuyService && isAmbulance && (
+          <AnimatedSection index={1} className="mb-6">
+            <AmbulanceProviders
+              providers={providers ?? []}
+              selectedId={providerId}
+              onSelect={setProviderId}
+              pickup={location}
+              drop={dropLocation}
+              isLoading={loadingProviders}
+              accentColor={theme.accent}
+            />
+          </AnimatedSection>
+        )}
+
+        {!isBuyService && !isAmbulance && (
           <AnimatedSection index={supportsInstantBooking ? 3 : 2} className="mb-6">
             <NearbyProviders
               providers={providers ?? []}
@@ -286,7 +340,25 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
           </AnimatedSection>
         )}
 
-        {isInstant && selectedProvider && !isBuyService && (
+        {isAmbulance && selectedProvider && ambulanceFare && (
+          <AnimatedSection index={2} className="mb-6">
+            <View
+              className="rounded-card px-4 py-3"
+              style={{
+                backgroundColor: theme.accentLight,
+                borderWidth: 1,
+                borderColor: `${theme.accent}30`,
+              }}
+            >
+              <SectionHeader
+                title="Ambulance Dispatch"
+                subtitle={`${selectedProvider.name} · ${formatCurrency(ambulanceFare.fare)} · ${ambulanceFare.routeLabel} · ETA ~${selectedProvider.nextSlot}`}
+              />
+            </View>
+          </AnimatedSection>
+        )}
+
+        {isInstant && selectedProvider && !isBuyService && !isAmbulance && (
           <AnimatedSection index={4} className="mb-6">
             <View
               className="rounded-card px-4 py-3"
@@ -323,9 +395,11 @@ export function ServiceBookingScreen({ serviceId }: ServiceBookingScreenProps) {
           price={price}
           providerName={selectedProvider?.name}
           priceLabel={
-            selectedProvider
-              ? `${selectedProvider.name}'s ${bookingType === 'instant' ? 'instant' : 'scheduled'} rate`
-              : 'Session Price'
+            isAmbulance && ambulanceFare
+              ? `${ambulanceFare.routeLabel} fare`
+              : selectedProvider
+                ? `${selectedProvider.name}'s ${bookingType === 'instant' ? 'instant' : 'scheduled'} rate`
+                : 'Session Price'
           }
           disabled={!canBook}
           onBookNow={() => router.push(`/services/${serviceId}/book`)}

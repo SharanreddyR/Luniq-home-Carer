@@ -9,6 +9,8 @@ interface BookingTypeToggleProps {
   value: BookingType;
   onChange: (type: BookingType) => void;
   providerLabel?: string;
+  instantLabel?: string;
+  scheduledLabel?: string;
   accentColor?: string;
   chipBg?: string;
 }
@@ -17,6 +19,8 @@ export function BookingTypeToggle({
   value,
   onChange,
   providerLabel = 'provider',
+  instantLabel = 'Instant Booking',
+  scheduledLabel = 'Schedule Visit',
   accentColor = APP_COLORS.accent,
   chipBg = APP_COLORS.chipBg,
 }: BookingTypeToggleProps) {
@@ -28,13 +32,13 @@ export function BookingTypeToggle({
   }[] = [
     {
       key: 'instant',
-      label: 'Instant Booking',
+      label: instantLabel,
       subtitle: `${providerLabel} arrives ASAP`,
       icon: 'sos',
     },
     {
       key: 'scheduled',
-      label: 'Schedule Visit',
+      label: scheduledLabel,
       subtitle: 'Pick date & time',
       icon: 'calendar',
     },
@@ -63,11 +67,13 @@ export function BookingTypeToggle({
               />
               <Text
                 variant="caption"
+                numberOfLines={2}
                 style={{
                   color: selected ? accentColor : '#64748B',
                   fontWeight: selected ? '700' : '500',
                   marginTop: 4,
                   fontSize: 11,
+                  textAlign: 'center',
                 }}
               >
                 {option.label}

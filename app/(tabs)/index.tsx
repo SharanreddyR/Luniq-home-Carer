@@ -17,6 +17,7 @@ import { useUser } from '@/hooks/useUser';
 import { useDashboard } from '@/hooks/useDashboard';
 import { useInsurance } from '@/hooks/useInsurance';
 import { InsuranceDetailsModal } from '@/features/insurance';
+import { SOSQuickModal } from '@/features/emergency/SOSQuickModal';
 import { ROUTES } from '@/constants/routes';
 import { getUserAvatarSource } from '@/constants/profile';
 import { getDisplayName } from '@/utils/format';
@@ -24,6 +25,7 @@ import { getDisplayName } from '@/utils/format';
 export default function HomeScreen() {
   const router = useTypedRouter();
   const [insuranceModalVisible, setInsuranceModalVisible] = useState(false);
+  const [sosModalVisible, setSosModalVisible] = useState(false);
   const { data: user } = useUser();
   const { data: dashboard, isLoading, refetch, isRefetching } = useDashboard();
   const { data: insurance } = useInsurance();
@@ -55,6 +57,7 @@ export default function HomeScreen() {
           notificationCount={dashboard.notificationCount}
           hasInsurance={!!insurance}
           onInsurancePress={() => setInsuranceModalVisible(true)}
+          onSOSPress={() => setSosModalVisible(true)}
           onProfilePress={() => router.push(ROUTES.PROFILE)}
         />
       </AnimatedSection>
@@ -63,6 +66,11 @@ export default function HomeScreen() {
         visible={insuranceModalVisible}
         insurance={insurance ?? null}
         onClose={() => setInsuranceModalVisible(false)}
+      />
+
+      <SOSQuickModal
+        visible={sosModalVisible}
+        onClose={() => setSosModalVisible(false)}
       />
 
       {/* 2. Health Summary Card */}
@@ -114,7 +122,7 @@ export default function HomeScreen() {
         <SectionHeader
           title="Connected Devices"
           subtitle="Wearables & health IoT"
-          actionLabel="Device Hub"
+          actionLabel="Connect Device"
           onAction={() => router.push(ROUTES.WEARABLES)}
         />
         <WearableStatusCard devices={dashboard.wearables} />

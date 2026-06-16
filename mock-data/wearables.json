@@ -140,6 +140,16 @@
       "source": "Apple Watch Series 9",
       "updatedAt": "2026-06-11T10:30:00",
       "icon": "👟"
+    },
+    {
+      "id": "lv-005",
+      "label": "ECG Tracking",
+      "value": "72",
+      "unit": "bpm · Normal Sinus",
+      "status": "normal",
+      "source": "Apple Watch Series 9",
+      "updatedAt": "2026-06-11T10:30:00",
+      "icon": "📈"
     }
   ],
   "recentFalls": [

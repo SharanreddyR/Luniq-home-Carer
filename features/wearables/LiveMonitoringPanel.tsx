@@ -1,6 +1,7 @@
 import { View } from 'react-native';
 
 import { Text } from '@/components/ui';
+import { ECGVitalCard } from '@/components/vitals/ECGVitalCard';
 import { IOT_COLORS } from '@/constants/wearables';
 import type { LiveVital } from '@/types/wearables';
 
@@ -23,6 +24,9 @@ interface LiveMonitoringPanelProps {
 }
 
 export function LiveMonitoringPanel({ vitals }: LiveMonitoringPanelProps) {
+  const standardVitals = vitals.filter((v) => v.icon !== 'ecg');
+  const ecgVitals = vitals.filter((v) => v.icon === 'ecg');
+
   return (
     <View>
       <View className="mb-3 flex-row items-center justify-between">
@@ -39,7 +43,7 @@ export function LiveMonitoringPanel({ vitals }: LiveMonitoringPanelProps) {
       </View>
 
       <View className="flex-row flex-wrap gap-3">
-        {vitals.map((vital) => {
+        {standardVitals.map((vital) => {
           const color = statusColors[vital.status];
           return (
             <View
@@ -83,6 +87,24 @@ export function LiveMonitoringPanel({ vitals }: LiveMonitoringPanelProps) {
           );
         })}
       </View>
+
+      {ecgVitals.length > 0 && <View className="mt-3" />}
+
+      {ecgVitals.map((vital) => (
+        <ECGVitalCard
+          key={vital.id}
+          label={vital.label}
+          value={vital.value}
+          unit={vital.unit}
+          status={vital.status}
+          color={IOT_COLORS.connected}
+          backgroundColor={IOT_COLORS.connectedLight}
+          cardBackgroundColor={IOT_COLORS.surface}
+          borderColor={IOT_COLORS.border}
+          source={vital.source}
+          live
+        />
+      ))}
     </View>
   );
 }

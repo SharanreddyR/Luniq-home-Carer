@@ -572,6 +572,30 @@
     ]
   },
   {
+    "id": "prov-018b",
+    "serviceId": "ambulance-booking",
+    "name": "Red Cross Ambulance",
+    "title": "ICU Ambulance",
+    "avatar": "https://i.pravatar.cc/150?u=redcross-amb",
+    "rating": 4.8,
+    "reviewCount": 198,
+    "distance": "2.1 km",
+    "availability": "available",
+    "nextSlot": "12 min",
+    "hourlyRate": 1800,
+    "experience": 12,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ],
+    "isVerified": true,
+    "specialties": [
+      "ICU",
+      "Ventilator Support"
+    ]
+  },
+  {
     "id": "prov-019",
     "serviceId": "medical-equipment-purchase",
     "name": "Medkart Pharmacy",

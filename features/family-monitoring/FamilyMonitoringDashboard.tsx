@@ -151,6 +151,12 @@ export function FamilyMonitoringDashboard() {
             unit={patient.vitals.temperature.unit}
             trend="stable"
           />
+          <VitalLiveCard
+            type="ecg"
+            value={patient.vitals.ecg.value}
+            unit={patient.vitals.ecg.unit}
+            trend="stable"
+          />
         </View>
       </AnimatedSection>
 

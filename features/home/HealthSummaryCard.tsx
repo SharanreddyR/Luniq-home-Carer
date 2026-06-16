@@ -2,6 +2,7 @@ import { View } from 'react-native';
 import Svg, { Path, Circle, Rect } from 'react-native-svg';
 
 import { Text } from '@/components/ui';
+import { ECGVitalCard } from '@/components/vitals/ECGVitalCard';
 import { APP_COLORS } from '@/constants/appColors';
 import { useTheme } from '@/hooks/useTheme';
 import type { VitalSign } from '@/types/dashboard';
@@ -38,6 +39,18 @@ function VitalIcon({ type, color }: { type: string; color: string }) {
           <Path d="M8 12h8" stroke={color} strokeWidth={1.8} />
         </Svg>
       );
+    case 'ecg':
+      return (
+        <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+          <Path
+            d="M2 12H6L8 6L12 18L16 8L18 12H22"
+            stroke={color}
+            strokeWidth={1.8}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </Svg>
+      );
     default:
       return (
         <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
@@ -63,6 +76,8 @@ interface HealthSummaryCardProps {
 
 export function HealthSummaryCard({ vitals }: HealthSummaryCardProps) {
   const { tokens } = useTheme();
+  const standardVitals = vitals.filter((v) => v.icon !== 'ecg');
+  const ecgVitals = vitals.filter((v) => v.icon === 'ecg');
   const allNormal = vitals.every((v) => v.status === 'normal');
   const syncedAt = new Date().toLocaleTimeString('en-IN', {
     hour: 'numeric',
@@ -122,7 +137,7 @@ export function HealthSummaryCard({ vitals }: HealthSummaryCardProps) {
       </View>
 
       <View className="flex-row flex-wrap gap-3">
-        {vitals.map((vital) => {
+        {standardVitals.map((vital) => {
           const trend = vital.trend ? trendConfig[vital.trend] : trendConfig.stable;
 
           return (
@@ -199,6 +214,23 @@ export function HealthSummaryCard({ vitals }: HealthSummaryCardProps) {
           );
         })}
       </View>
+
+      {ecgVitals.length > 0 && <View className="mt-3" />}
+
+      {ecgVitals.map((vital) => (
+        <ECGVitalCard
+          key={vital.id}
+          label={vital.label}
+          value={vital.value}
+          unit={vital.unit}
+          status={vital.status}
+          color={APP_COLORS.accent}
+          backgroundColor={APP_COLORS.accentLight}
+          cardBackgroundColor={APP_COLORS.cardBg}
+          borderColor={APP_COLORS.border}
+          live
+        />
+      ))}
     </View>
   );
 }
